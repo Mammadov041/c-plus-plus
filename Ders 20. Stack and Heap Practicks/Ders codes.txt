@@ -1,0 +1,54 @@
+#include<iostream>
+
+using namespace std;
+
+
+
+
+void main()
+{
+
+	// Const-and pointers => 3 cur olur
+	// 1. pointer to const => saxlanilan address deishile bilmez lakin adresdeki deyer deishe biler
+	// 2. const pointer    => Address deishile biler lakin icindeki deyer deishile bilmez
+	// 3. const pointer to const value  => hecbiri deishe bilmez
+
+
+	//// const pointer
+	//const int number = 10;
+	//const int* ptr = &number;
+
+	//ptr = new int(15);
+	///**ptr  = 15;*/ // error
+
+
+	// int number = 10;
+	// const int* ptr = &number;
+
+
+
+	//// pointer to const =>  saxlanilan addressin deishmeyeceyine soz verir
+
+	//int number = 10;
+
+	//int* const ptr = &number;
+	////ptr = new int; // error
+	//*ptr = 15;
+
+	//// const to pointer 
+	//const int* const ptr_2 = &number;
+
+
+	////  practiks
+	//    *  1. pushFront(int* arr, int* size, int element)         = > funksiyanin evveline elave etmek
+	//    *  2. insert(int* arr, int* size, int index, int element) = > instenilen indekse elave etmek
+	//    *  3. deleteFront(int* arr, int* size)                    = > Evveldekini silen
+	//    *  4. deleteBack(int* arr, int* size)                     = > sondaki elementi silen
+	//    *  5. deleteByIndex(int* arr, int* size, int index)       = > indekse gore silmey
+	//    *  6. compineTwoBlock(int* arr_1, int* arr_2, int size_1, int size_2, int size_3) = > iki arrayin birreshib yeni array olaraq qayitmasi
+	//    *  7. deleteBlcokFrom(int* arr_1, int* arr_2, int size_1, int size_2) = > arrayden block element silmek(birinci arraydan ikinci arrayin elementlerini silmey)
+	
+
+
+
+}

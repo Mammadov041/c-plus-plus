@@ -1,0 +1,58 @@
+#include <iostream>
+
+using namespace std;
+
+// constructor 4 cur olur
+// 1. Default Constructor
+// 2. Constructor with parametr
+// 3. Copy Constructor
+// 4. Move Constructor
+// -----------------------------------------------------
+
+// Destructor  => Object silinen zaman aftomatik ishleyen funksiyadir
+			// Meqsed  Heapde yaradilmish fieldleri orada sile bilerik.
+
+struct Student
+{
+	char* name = nullptr;
+	char* surname = nullptr;
+	int age = 0;
+
+	// Constructor
+	Student(char* _name, char* _surname, int _age)
+	{
+		name = _name;
+		surname = _surname;
+		age = _age;
+	}
+
+
+	// Destructor
+	~Student()
+	{
+		cout << "Hakuna Matata" << endl;
+		if (name != nullptr)
+			delete[] name;
+		if (surname != nullptr)
+			delete[] surname;
+	}
+
+};
+
+int main()
+{
+	//Student st;
+	//st.name = new char[] {"Ilkin"};
+	//st.surname = new char[] {"Agazade"};
+	//st.age = 19;
+
+	//
+	//Student st1;
+	//st1.age = 19;
+
+
+	//Student* st = new Student(new char[] {"Ilkin"}, new char[] {"Agazade"}, 19);
+
+	//delete st;
+
+}

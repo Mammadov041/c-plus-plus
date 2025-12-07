@@ -1,0 +1,5 @@
+type casting
+
+if
+else if
+else

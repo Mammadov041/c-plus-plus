@@ -1,0 +1,65 @@
+#include <iostream>
+using namespace std;
+
+
+// Macros
+
+//#define PI 3.14
+//
+//#define start {
+//#define end }
+//
+//
+//
+//
+//int main()
+//start
+//	// ** Pre-processor
+//	// #  => symbolu ile yazilan emirler Pre-Processor emridir
+//	cout << PI << endl;
+//end
+//#undef end;
+
+//#define PI 3.14
+//
+//#ifndef PI 
+//	#define PI = 3.42
+//#endif // !1
+//
+//#define print(q, e) cout << q << e
+//#define printLine(x) cout << x << endl
+//
+//#define max(a,b) (a > b)
+
+#pragma warning (disable:4996)
+
+
+#define NAME "Ulvi"
+void main()
+{
+
+	char* name = new char[] {"Ulvi"};
+	
+	//cout << "Salam" << endl;
+
+	//print("Salam");
+	//print(155);
+
+	/*print("Salam", "Sagol");
+	printLine("Salam");
+
+	max(1, 2);*/
+
+	char* name = new char[50];
+	const char* text = "Salasdasdam";
+
+
+
+	strcpy(name, text);
+
+	cout << name << endl;
+
+	cout << __TIME__ << endl;
+	cout << __DATE__ << endl;
+	cout << __FILE__ << endl;
+}

@@ -1,0 +1,58 @@
+#include<iostream>
+
+
+using namespace std;
+
+void main() {
+
+	//std::cout << 155 << "\n" << std::endl;
+	//std::cout << "hakuna Matata 2"; 
+
+
+	//cout << 155 << "\n" << endl;
+	//cout << "hakuna matata 2";
+
+	/*
+	cout << '4' << endl;
+	cout << "Salam" << endl;
+	*/
+
+	// exe
+	// pause
+	// system
+	// escape
+
+	//system("color 50");
+	//cout << "Salam\f" << endl;
+	//system("pause");
+
+	//------------------------------------------
+	cout << "  ********   " << endl;
+	cout << "*            " << endl;
+	cout << "*            " << endl;
+	cout << "*            " << endl;
+	cout << "*            " << endl;
+	cout << "*            " << endl;
+	cout << "  ********   " << endl;
+
+	
+	/*
+	Multi
+	Line
+	Comment
+	*/
+
+	// // => single line comment (bir setirlik komment)
+	// ctr + k + c  => kommente salmaq
+	// ctr + k + u  => Kommentden cixarmaq
+	// ctr + k + d  => Kodu seliqeye salir
+	// ctr + d      => Setirin dublicatin cixarir
+    // alt + mous     => Cursor idare dilir
+	// alt + arrow down and up   => setirin yerini deishirik
+	// ctr + f5   => without debuging run
+	// f5         => with debuging
+	// ::  => scope resulation 
+}
+
+
+

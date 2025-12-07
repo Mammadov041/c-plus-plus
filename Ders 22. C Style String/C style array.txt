@@ -1,0 +1,71 @@
+#include<iostream>
+
+using namespace std;
+
+int findCount(char* arr)
+{
+	int count = 0;
+	for (char* i = arr; *i != '\0'; i++)
+		count++;
+
+	return count;
+}
+
+void Reverse(char * arr)
+{
+	int len = findCount(arr);
+	for (size_t i = 0; i < len/2; i++)
+	{
+		char save = arr[i];
+		arr[i] = arr[len - i-1];
+		arr[len - i - 1] = save;
+	}
+}
+
+
+void mystrcpy(char*& str1, char* str2)
+{
+	int len = findCount(str2) + 1;
+	str1 = new char[len];
+
+	for (size_t i = 0; i < len; i++)
+		str1[i] = str2[i];
+}
+
+void mystrcpy(char* str1, int len,char* str2)
+{
+	for (size_t i = 0; i < len; i++)
+		str1[i] = str2[i];
+}
+
+void main()
+{
+
+	
+	/*char* text = new char[6] {'S', 'a', 'l', 'a', 'm', '\0'};
+
+	cout << "Evvel: " << text << endl;
+	Reverse(text);
+	
+	cout << "Sonra: " << text << endl;*/
+
+
+	char text[30];
+
+	cout << "Adinizi daxil eidn: ";
+
+	cin.getline(text, 30);
+
+	//// birinci funksiya ile
+	//char* name;
+	//mystrcpy(name, text);
+		
+	
+	// ikinci funksiya ile
+	int len = findCount(text)+1;
+	char* name = new char[len];
+	mystrcpy(name,len, text);
+
+	cout << name << endl;
+
+}

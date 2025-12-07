@@ -1,0 +1,237 @@
+#include <iostream>
+
+using namespace std;
+
+
+int main()
+{
+	// static Array
+	// Array => Eyni type-li elementler coxluqu
+
+
+
+	//int coxluq[10]; // define
+
+	//cout << sizeof coxluq << endl;    // arrayin ram uzerinde tutduqu yer
+	//cout << sizeof coxluq[0] << endl; 
+
+	//cout << coxluq << endl;
+	//cout << int(&coxluq[0]) << endl;
+	//cout << int(&coxluq[1]) << endl;
+	//cout << int(&coxluq[2]) << endl;
+	//cout << int(&coxluq[3]) << endl;
+
+
+
+	//////////////////////////////////////////////////////
+	//int array[10]; // define 
+	////int array_2[10] = { 1,2,3,4,5,6 }; // initalize prosesi. her iki sytax eynidir
+	//int array_2[10]{ 1,2,3,4,5,6 };
+	//int array_3[10]{  };
+
+
+	//cout << array[3] << endl;
+	//cout << array_3[9] << endl;
+
+	////////////////////////////////////////////////////
+	//int arr[10]{ 1,2,3, 'A', 'B', 'C' };
+
+	//for (size_t i = 0; i < 10; i++)
+	//{
+	//	cout << arr[i] << " ";
+	//}
+
+
+	////////////////////////////////////////////////////
+	//double arr[]{1,2,5,2,5,2,5,25,2,5,2,5,25,2,5,25,2,5,2,5,25};
+
+
+	//int len = sizeof arr / sizeof arr[0]; // arrayin size  yeni nece elementli olduqunu oyrendik
+	//cout << len << endl;
+
+	/////////////////////////////////////////////////////
+
+	//// stack 1 mb => 
+
+	//int arr[250000];
+
+
+	//const int size = 100;
+	//int arr[size];
+
+
+	/*/// /////////////////////////////////////////////////
+	int arr[5]{};
+	arr[0] = 10;
+	arr[1] = 11;
+	arr[2] = 12;
+	arr[3] = 13;
+	arr[4] = 14;
+	arr[2] = -155;
+	int len = sizeof arr / sizeof arr[0];
+	for (size_t i = 0; i < len; i++)
+	{
+		cout << arr[i] << " ";
+	}*/
+
+	//// /////////////////////////////
+	//int arr[5];
+	//for (size_t i = 0; i < 5; i++)
+	//{
+	//	cout << "eded daxil edin:  ";
+	//	cin >> arr[i];
+	//}
+
+	//for (size_t i = 0; i < 5; i++)
+	//{
+	//	cout << arr[i] << " ";
+	//}
+	/////////////////////////////////////////////
+	// static array  => hazirdfa kecdiyimiz
+	// Dinamic array => deishdirile bilen arrayler 
+	//const int size = 10;
+	//double arr[size]{};
+
+	// stack => 1mb
+
+
+	// // // /// / / // / / / / / / / / // / / 
+	// // // /// / / // / / / / / / / / // / / 
+	//// TASK 1
+	//// Size :10 | Eelementleri istifadeci daxil edir (int type-da)
+	//// Elementlerin cemini tapmaq lazimdir
+	//const int size = 10;
+	//int array[size]{};
+	//// arrayi doldurmaq
+	//for (size_t i = 0; i < size; i++)
+	//{
+	//	cout << "Eded daxil edin: ";
+	//	cin >> array[i];
+	//}
+	//// array show
+	//cout << endl;
+	//cout << endl;
+	//for (size_t i = 0; i < size; i++)
+	//{
+	//	cout << array[i] << " ";
+	//}
+	//cout << endl;
+	//cout << endl;
+
+	//// elementleri cemi
+	//int cem = 0;
+	//for (size_t i = 0; i < size; i++)
+	//	cem += array[i];
+	//
+	//cout << "Cem: " << cem << endl;
+
+
+	//// TASK 2: Size: 15
+	//// Elementler random olmalidir (-5 5 araliqinda)
+	//// Menfi, Musbet ve sifirlarin sayini gostermek lazimdir
+
+	//int min = -5, max = 5, arr[15];
+	//for (size_t i = 0; i < 15; i++)
+	//	arr[i] = min + rand() % (max - min);
+
+	//// array show
+	//cout << endl;
+	//cout << endl;
+	//for (size_t i = 0; i < 15; i++)
+	//{
+	//	cout << arr[i] << " ";
+	//}
+	//cout << endl;
+	//cout << endl;
+
+
+	//int menfi = 0, musbet = 0, sifir = 0;
+	//for (size_t i = 0; i < 15; i++)
+	//{
+	//	if (arr[i] > 0) musbet++;
+	//	else if (arr[i] < 0) menfi++;
+	//	else sifir++;
+	//}
+
+	//cout << "Menfiler: " << menfi << endl;
+	//cout << "Musbetler: " << musbet<< endl;
+	//cout << "Sifirlar: " << sifir << endl;
+
+
+	////// TASK 3: Size 10:
+	////// Elementler random olmalidir (-10 10 araliqinda)
+	////// minimum ve maksimum elementleri tapmaq lazimdir
+	//srand(time(0));
+	//int min = -10, max = 10, arr[10];
+	//for (size_t i = 0; i < 10; i++)
+	//	arr[i] = min + rand() % (max - min);
+
+	//// array show
+	//cout << endl;
+	//cout << endl;
+	//for (size_t i = 0; i < 10; i++)
+	//{
+	//	cout << arr[i] << " ";
+	//}
+	//cout << endl;
+	//cout << endl;
+
+	//// max ve min axtarilmasi
+	//int maxElement = arr[0];
+	//int minElement = arr[0];
+	//for (size_t i = 0; i < 10; i++)
+	//{
+	//	if (arr[i] > maxElement)
+	//		maxElement = arr[i];
+
+	//	if (arr[i] < minElement)
+	//		minElement = arr[i];
+	//}
+	//cout << maxElement << endl;
+	//cout << minElement << endl;
+
+
+	////// TASK 4: Size:  | ASCII - deki butun boyuk herf-leri Array-a doldurun ve cap edin
+	//char arr[26];
+	//int a = 65;
+	//for (size_t i = 0; i < 26; i++)
+	//{
+	//	arr[i] = a;
+	//	a++;
+	//}
+
+	//for (size_t i = 0; i < 26; i++)
+	//{
+	//	cout << arr[i] << " ";
+	//}
+
+
+
+
+
+	////// TASK 5: Arreyi tersine cevirin (yeni array yaratmadan)
+	//	//// array = [5, 2, 3, 7] => array = [7, 3, 2, 5]
+
+	//int array[6]{ 1,2,3,4,5,6 };
+	//int endIndex = 5;
+	//for (size_t i = 0; i < 6/2; i++)
+	//{
+	//	int temp = array[i];
+	//	array[i] = array[endIndex];
+	//	array[endIndex] = temp;
+	//	endIndex--;
+	//}
+
+	//for (size_t i = 0; i < 6; i++)
+	//{
+	//	cout << array[i] << " ";
+	//}
+
+/////////////////////////////////////////////
+	int arr[5]{ 1,2,3,4,5 };
+	size_t i;
+	for ( i = 0; i < 5; i++)
+	{
+		cout << arr[i] << " " << endl;
+	}
+}

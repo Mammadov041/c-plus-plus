@@ -1,0 +1,179 @@
+#include<iostream>
+#include <cmath>
+
+
+
+
+using namespace std;
+
+
+
+int main()
+{
+
+
+	//3. İstifadəçi banka qoyacağı pulu və İLLİK üzərinə gəlinəcək faizi daxil edir.
+	//	Ekrana faizdən AYLIQ gələcək gəliri hesablayan proqram yazın.
+	//(Məsələn, 1000 manat və 10 faizdirsə, bir il sonra 1100 manat olacaq)
+
+	/*float pul, faiz;
+	cout << "Pul daxil edin: ";
+	cin >> pul;
+	cout << "Faizi daxil edin: ";
+	cin >> faiz;
+
+	float illikFaizGeliri = pul * faiz / 100;
+
+	cout << pul + illikFaizGeliri << endl;
+	cout << round(illikFaizGeliri / 12) << endl;*/
+
+
+
+
+	//4. İstifadəçi klaviaturadan məsafəni, hər 100 km - ə benzin sərfiyyatını və üç növ benizinin 
+	//	qiymətini daxil edir.Benzinin müxtəlif növləri üçün gedişin müqayisəli qiymətlər cədvəlini ekrana çıxarın. 
+	//	(A - 92, A - 95, Premium)
+
+	/*float mesafe, serfiyyat, a92, a95, a98;
+	cout << "Sira ile Mesafe  serfiyyat a92  a95 ve a98  deyerlerini daxil edin: ";
+	cin >> mesafe >> serfiyyat >> a92 >> a95 >> a98;
+
+
+	float umumiB = (serfiyyat / 100) * mesafe;
+
+	cout << mesafe << " km ucun a92 oktanli benzine odenilmelidir " << umumiB * a92 << endl;
+	cout << mesafe << " km ucun a95 oktanli benzine odenilmelidir " << umumiB * a95 << endl;
+	cout << mesafe << " km ucun a98 oktanli benzine odenilmelidir " << umumiB * a98 << endl;*/
+
+
+	////7. Ekrana 3 rəqəmli ədəd daxil edilir.Onu tərsinə çevirin. 
+	////	(məsələn. 357 daxil edili, ekrana 753 çıxarmaq lazımdır)
+
+	//int number;
+	//cout << "3 reqemli eded daxil edin: ";
+	//cin >> number; // 357
+
+	//int num_1 = number / 100;
+	//int num_2 = (number / 10) % 10;
+	//int num_3 = number  % 10;
+	// 
+	//int eks = (num_3 * 100) + (num_2 * 10) + num_1;
+	//cout << eks << endl;
+
+
+
+	
+
+	//8. İstifadəçi 4 rəqəmli ədəd daxil edir.Bu ədədin 1 və 3 - cü rəqəmlərinin cəmini, 
+	//	2 və 4 - cü rəqəmlərinin fərqini tapıb ekrana çıxaran proqram yazın.
+
+
+	//int number;
+	//cout << "4 reqemli eded daxil edin: ";
+	//cin >> number; // 3575
+
+	//int num_1 = number / 1000;
+	//int num_2 = (number / 100) % 10;
+	//int num_3 = (number / 10) % 10;
+	//int num_4 = number % 10;
+
+	//cout << "1 ve 3 - cu reqemlerin cemi: " << num_1 + num_3 << endl;
+	//cout << "2 ve 4-cu reqemlerin ferqi: " << num_2 - num_4 << endl;
+	// ----------------------------------------------------------------------
+	// ----------------------------------------------------------------------
+	// NULL  nullptr  nullterminator ve 0 dan basqa demek olarki hershey true-dur
+	//cout << (false && cout << "Ruslan" << endl) << endl;
+	// ------------------------------------------------------
+	// ------------------------------------------------------
+
+	// Type casting (Type conversion) => type-lar arasi cevrilme
+	// NULL  nullptr  nullterminator ve 0 dan basqa demek olarki hershey true-dur
+	
+		// 1. Iplicite (qeyri askar)
+		// Qeyd: Build in data type-lar demek olarki hamisi qeyri askar bir birine cevririr
+
+	//int a = 16.365;
+	//bool b = 0.00000000009;
+	//char c = b;
+	//bool q = '\0';
+
+	// 2. Explicite (askar)
+	//float num = 10.5;
+
+	//cout << num << endl;
+	//cout << (int)num << endl;
+	//cout << (bool)num << endl;
+	//cout << int(num) << endl;
+	//cout << double(num) << endl;
+	//cout << char(num) << endl;
+	//cout << bool(num) << endl;
+	//
+	//cout << typeid(num).name() << endl;
+
+
+
+/*
+6. *** İstifadəçi kəsr ədəd daxil edir. (məs: 5.23653) Onu 100də birlərə qədər yuvarlaqlaşdıran(!)
+program yazın. (Yuvarlaqlaşdırma tam mənası ilə yox. Sadəcə nöqtədən sonra iki rəqəm qalmalıdır.
+Misalda verilmiş rəqəm üçün bu 5.23 olacaq və bu düzgün cavabdır, Riyazi yuvarlaqlaşdırsaq 5.24
+almalıyıq bu hal lazım deyil) (5.6566 – 5.65 \\ 1.23152 – 1.23)
+
+
+*/
+
+//double number;
+//cout << "Eded daxil edin: ";
+//cin >> number; //  5.23653
+//
+//int tam = number; // 5
+//
+//number = number - tam; // 0.23653
+//number *= 100;// 23.653
+//number = int(number); // 23
+//number /= 100; // 0.23
+//
+//number = number + tam;// 5.23
+//
+//cout << number << endl;
+
+//
+///*task 6   yol 2*/
+//	float num; 
+//	cout << "kesr eded daxil edin : " << endl;
+//	cin >> num;
+//	int hesab = (num * 100);
+//	cout << float(hesab) / 100 << endl;
+
+
+
+
+/*
+
+4. İstifadəçi günün başlanğıcından neçə saniyə keçdiyini daxil edir. (00:00dan başlayır, 01:00dursa
+istifadəçi 3600 daxil etməlidir , çünki saniyə ilə daxil edir). Günün sonuna neçə saat, dəqiqə və
+saniyə qaldığını hesablayan program yazın.
+
+*/
+
+//double second;
+//cout << "Saniye daxil edin: ";
+//cin >> second;
+//
+//double gunSaniye= 24 * 60 * 60;
+//gunSaniye = gunSaniye - second;
+//
+//int saat = gunSaniye / 3600;
+//gunSaniye -= (saat * 3600);
+//
+//int deq = gunSaniye / 60;
+//gunSaniye -= (deq * 60);
+//
+//
+//cout << saat << ":" << deq << ":" << gunSaniye << endl;
+
+
+}
+
+
+
+

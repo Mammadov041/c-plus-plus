@@ -1,0 +1,332 @@
+#include<iostream>
+
+using namespace std;
+
+
+void printArray(int* _array, int size)
+{
+	for (size_t i = 0; i < size; i++)
+	{
+		cout << _array[i] << " ";
+	}
+	cout << endl;
+}
+
+
+void fillArray(int* _array, int size, int min=0, int max=20)
+{
+
+	for (size_t i = 0; i < size; i++)
+		_array[i] = min + rand() % (max - min);
+}
+
+
+void ortaqArr(int*& oldArr_1, int* oldArr_2, int& size_1, int size_2)
+{
+	int* temp = new int[size_1];
+	int count = 0;
+	bool isCheck;
+
+	for (size_t i = 0; i < size_1; i++)
+	{
+		isCheck = false;
+		for (size_t j = 0; j < size_2; j++)
+		{
+			if (oldArr_1[i] == oldArr_2[j])
+			{
+				isCheck = true;
+				break;				
+			}
+		}
+
+		if (isCheck == true)
+		{
+			for (size_t k = 0; k < count; k++)
+			{
+				if (temp[k] == oldArr_1[i])
+				{
+					isCheck = false;
+					break;
+				}
+			}
+
+			if (isCheck == true)
+			{
+				temp[count] = oldArr_1[i];
+				count++;
+			}
+		}
+	}
+
+	size_1 = count;
+	int* uniqueArr = new int[size_1];
+	for (size_t i = 0; i < count; i++)
+		uniqueArr[i] = temp[i];
+
+
+	delete[] temp;
+	delete[] oldArr_1;
+	oldArr_1 = uniqueArr;
+}
+
+
+
+void task_4(int*& oldArr_1, int* oldArr_2, int& size_1, int size_2)
+{
+
+	int* temp = new int[size_1];
+	int count = 0;
+
+	bool isCheck;
+	for (size_t i = 0; i < size_1; i++)
+	{
+		isCheck = false;
+		for (size_t j = 0; j < size_2; j++)
+		{
+			if (oldArr_1[i] == oldArr_2[j])
+			{
+				isCheck = true;
+			}
+		}
+
+		if (isCheck == false)
+		{
+			for (size_t k = 0; k < count; k++)
+			{
+				if (temp[k] == oldArr_1[i])
+				{
+					isCheck = true;
+					break;
+				}
+			}
+
+			if (isCheck == false)
+			{
+				temp[count] = oldArr_1[i];
+				count++;
+			}
+		}
+	}
+
+	size_1 = count;
+	int* uniqueArr = new int[size_1];
+	for (size_t i = 0; i < count; i++)
+		uniqueArr[i] = temp[i];
+
+
+	delete[] temp;
+	delete[] oldArr_1;
+	oldArr_1 = uniqueArr;
+}
+
+
+
+void main()
+{
+	srand(time(0));
+	///*
+	//3. İki massiv verilib: А[M] və B[N] (M və N klaviaturadan daxil
+	//edilir). Minimal ölçüdə üçüncü massiv yaradıb bu iki
+	//massivin ortaq elementlərini A massivinə yazın.
+	//*/
+
+
+	/*int size_1, size_2;
+	cout << "Birinci Massivin olcusunu daxil edin: ";
+	cin >> size_1;
+	cout << "Ikinci Massivin olcusunu daxil edin: ";
+	cin >> size_2;
+
+	int* arr_1 = new int[size_1];
+	int* arr_2 = new int[size_2];
+
+	fillArray(arr_1, size_1);
+	fillArray(arr_2, size_2);
+
+	cout << "Arr 1: ";
+	printArray(arr_1, size_1);
+	cout << "Arr 2: ";
+	printArray(arr_2, size_2);*/
+
+
+	//ortaqArr(arr_1, arr_2, size_1, size_2);
+
+
+	//cout << "Uniq: ";
+	//printArray(arr_1, size_1);
+
+
+
+
+
+
+	///*
+	//4. İki massiv verilib: А[M] və B[N] (M və N klaviaturadan daxil
+	//edilir). Minimal ölçüdə üçüncü massiv yaradıb, A-da olub
+	//B-də olmayan elementləri A massivinə yazın.
+	//Təkrarlanmasın.
+	//*/
+
+
+	//int size_1, size_2;
+	//cout << "Birinci Massivin olcusunu daxil edin: ";
+	//cin >> size_1;
+	//cout << "Ikinci Massivin olcusunu daxil edin: ";
+	//cin >> size_2;
+
+	//int* arr_1 = new int[size_1];
+	//int* arr_2 = new int[size_2];
+
+	//fillArray(arr_1, size_1, 1,5);
+	//fillArray(arr_2, size_2);
+
+	//cout << "Arr 1: ";
+	//printArray(arr_1, size_1);
+	//cout << "Arr 2: ";
+	//printArray(arr_2, size_2);
+
+
+	//task_4(arr_1, arr_2, size_1, size_2);
+
+
+	//cout << "Uniq: ";
+	//printArray(arr_1, size_1);
+}
+
+// =================================================================================================================
+#include<iostream>
+#include<string>
+
+using namespace std;
+
+
+void printArray(int* arr, int size)
+{
+	for (size_t i = 0; i < size; i++) 
+		cout << arr[i] << " ";
+	cout << endl;
+}
+
+void fillArray(int* arr, int size, int min=0, int max=10)
+{
+	for (size_t i = 0; i < size; i++)
+		arr[i] = min + rand() % (max - min);
+}
+
+
+
+
+
+
+void task_5(int *& oldArray_1, int * oldArray_2, int& size_1, int size_2)
+{
+	int* newArray = new int[size_1 + size_2];
+	int count = 0;
+
+	bool isCheck;
+	for (size_t i = 0; i < size_1; i++)
+	{
+		isCheck = true;
+		for (size_t j = 0; j < size_2; j++)
+		{
+			if(oldArray_1[i] == oldArray_2[j])
+			{
+				isCheck = false;
+				break;
+			}
+		}
+		
+		if (isCheck == true)
+		{
+			for (size_t k = 0; k < count; k++)
+			{
+				if (newArray[k] == oldArray_1[i])
+				{
+					isCheck = false;
+					break;
+				}
+			}
+
+			if(isCheck == true) 
+				newArray[count++] = oldArray_1[i];
+		}
+	}
+
+
+	for (size_t i = 0; i < size_2; i++)
+	{
+		isCheck = true;
+		for (size_t j = 0; j < size_1; j++)
+		{
+			if (oldArray_2[i] == oldArray_1[j])
+			{
+				isCheck = false;
+				break;
+			}
+		}
+
+		if (isCheck == true)
+		{
+			for (size_t k = 0; k < count; k++)
+			{
+				if (newArray[k] == oldArray_2[i])
+				{
+					isCheck = false;
+					break;
+				}
+			}
+
+			if (isCheck == true)
+				newArray[count++] = oldArray_2[i];
+		}
+	}
+
+	size_1 = count;
+	int* temp = new int[size_1];
+	for (size_t i = 0; i < size_1; i++)
+		temp[i] = newArray[i];
+	
+	delete[] newArray;
+	delete[] oldArray_1;
+
+	oldArray_1 = temp;
+}
+
+
+
+void main()
+{
+	//5. İki massiv verilib : А[M] və B[N](M və N klaviaturadan daxil
+	//	edilir).Minimal ölçüdə üçüncü massiv yaradıb, A və B - nin
+	//	ortaq olmayan elemntlərini A massivinə yazın.
+	//	Təkrarlanmasın.
+
+	srand(time(0));
+	int size_1, size_2;
+
+	cout << "Birinci arrayin olcusunu daxil edin: ";
+	cin >> size_1;
+	cout << "Ikinci arrayin olcusunu daxil edin: ";
+	cin >> size_2;
+
+	int* arr_1 = new int[size_1];
+	int* arr_2 = new int[size_2];
+
+	fillArray(arr_1, size_1);
+	fillArray(arr_2, size_2);
+	
+
+	cout << "Array 1: ";
+	printArray(arr_1, size_1);
+	cout << "Array 2: ";
+	printArray(arr_2, size_2);
+
+	task_5(arr_1, arr_2, size_1, size_2);
+
+
+
+	cout << "Array 1: ";
+	printArray(arr_1, size_1);
+
+
+}

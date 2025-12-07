@@ -1,0 +1,66 @@
+#include <iostream>
+
+using namespace std;
+
+
+// -----------------------------------------------------
+// this => structin objectine gosterici (Ozude bir pointerdir)
+// -----------------------------------------------------
+// Nested struct  => ic ice struct yaradilmasi
+// -----------------------------------------------------
+
+
+
+
+struct Student
+{
+
+	struct Date
+	{
+		int day;
+		int month;
+		int year;
+	};
+
+	char* name = nullptr;
+	char* surname = nullptr;
+	int age = 0;
+
+	Date birthdate;
+
+	// Constructor
+	Student(char* name, char* surname, int age)
+	{
+		this->name = name;
+		this->surname = surname;
+		this->age = age;
+	}
+
+
+	// Destructor
+	~Student()
+	{
+		cout << "Hakuna Matata" << endl;
+		if (this->name != nullptr)
+			delete[] this->name;
+		if (this->surname != nullptr)
+			delete[] this->surname;
+	}
+
+};
+
+int main()
+{
+	Student st(new char[] {"Ilkin"}, new char[] {"Agazade"}, 19);
+
+	Student st1(new char[] {"Ilkin"}, new char[] {"Agazade"}, 19);
+
+
+
+
+
+	//Student* st = new Student(new char[] {"Ilkin"}, new char[] {"Agazade"}, 19);
+
+	//delete st;
+
+}

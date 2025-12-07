@@ -1,0 +1,30 @@
+struct Counter
+{
+private:
+	int _min;
+	int _max;
+	int _currentValue;
+public:
+	Counter(int min, int max);
+	void increment();
+	void decrement();
+	int getCurrent();
+};
+
+int main()
+{
+	Counter c(0, 100);
+	c.increment();
+	cout << c.getCurrent(); // 1
+	c.increment();
+	cout << c.getCurrent(); // 2
+}
+
+
+Qeyd: Rəqəmsal sayğac məhdud diapazonlu dəyişəndir. Onun tam qiyməti
+təyin edilmiş maksimum qiymət həddinə çatdığı zaman sıfırlanır.
+(məsələn: 0-100 diapazonunda qiymət alır)
+Bu cür sayğacın parametri kimi rəqəmsal saatı, kilometr ölçən sayğacı
+nümunə göstərmək olar. Bu cür sayğac üçün sinfi təyin edin. Maksimal və
+minimal qiymətlərin verilməsini, sayğacın qiymətinin 1 vahid artırılmasını,
+cari qiymətin qaytarılmasını təmin edin.

@@ -1,0 +1,54 @@
+#include<iostream>
+#include<conio.h> // _getch(), _putch()
+#include<Windows.h>
+using namespace std;
+
+
+
+int main()
+{
+	// _getch()   _putch()
+	// inline function
+	// template function
+
+
+	//char a;
+	// cin >> a;
+	//a = _getch(); // entere click etmeyimizi gozlemeden duymeye basdiqda isleyir
+
+	//cout <<"Data is : " << a << endl;
+	
+	//_putch(65); // verilmish reqemin asscci  tabeldaki qarsiliqidir
+
+	//int temp;
+	//while (true)
+	//{
+	//	system("cls");
+	//	temp = _getch();
+	//	if (temp == 224)
+	//	{
+	//		temp = _getch();
+	//		if (temp == 72)
+	//		{
+	//			cout << "Up" << endl;
+	//		}
+	//		else if (temp == 75)
+	//		{
+	//			cout << "Left" << endl;
+	//		}
+	//		else if (temp == 77)
+	//		{
+	//			cout << "Right" << endl;
+	//		}
+	//		else if (temp == 80)
+	//		{
+	//			cout << "Down" << endl;
+	//		}
+	//	}
+	//}
+
+
+
+
+
+}

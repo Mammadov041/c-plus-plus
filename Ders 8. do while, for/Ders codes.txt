@@ -1,0 +1,172 @@
+#include<iostream>
+#include <list>
+#include<conio.h>
+using namespace std;
+
+
+
+
+int main()
+{
+	// random => rand() funksiyasi ile yaradilir
+
+	srand(time(NULL));
+	// 0-10 araliqi	
+	//int ranNum = rand() % 10;
+	//cout << ranNum << endl;
+
+
+	//int min = 10;
+	//int max = 50;
+
+	//int rundNum = min + rand() % (max - min);
+
+	//cout << rundNum << endl;
+
+	// // // // // // // // // // // // // // 
+
+	// do while => do while istenilen bir halda birinci iteraisyani yerine yetiri ikinciiterasiadan etibaren shert yoxlanilmaqa baslayir
+
+	/*
+	int num, factorial = 1;
+	cout << "Eded daxil edin: ";
+	cin >> num;
+
+	do
+	{
+		factorial *= num;
+		num--;
+	} while (num > 0);
+
+	cout << factorial << endl;
+	*/
+
+	// // // // // // // // // // // // // // // // 
+	 // // // // // // // // // // // // // // //
+
+	 // For =>  eyer biz dovrun kankret olaraq neqeder tekrar olunacaqini bilirikse for istifade etmeyimiz daha meslehetdir
+
+
+
+
+	/*for (int j = -10; j < 5; j++)
+	{
+		cout << "Hakuna matat " << j << endl;
+	}*/
+
+	//int j;
+	//for (j = 10; j > 5; j--)
+	//{
+	//	cout << "Hakuna matat " << j << endl;
+	//}
+	//
+	//cout << j << endl;
+
+	// sonsuz dovur
+
+	/*for (;;)
+	{
+		cout << "Ruslan" << endl;
+	}*/
+
+	//////////////////////////////////////////////////////
+	// example factorialin tapilmasi
+	//int num,factorial = 1;
+	//cout << "Eded daxil edin: ";
+	//cin >> num;
+	//for (size_t i = 1; i <= num; i++) factorial *= i;
+
+	//cout << factorial << endl;
+	// // // // // // // // // // // // // // // // // // //
+	//// iki ve daha artiq parametirli for
+
+	//for (size_t i = 0, j = 100; i < 10; i++)
+	//{
+
+
+	//}
+
+	// // // // // // // // // // // // // // //
+	//// nested for => 
+
+	//for (size_t i = 0; i < 3; i++) // i = 2
+	//{
+	//	cout << "i => " << i << endl;
+	//	for (size_t j = 0; j < 5; j++) // j = 0
+	//	{
+	//		cout << "j => " << j << endl;
+	//	}
+	//	cout << " --------------------- " << endl;
+
+	//}
+
+	// TASK 1
+	//2. Klaviaturadan 10 tam ədəd daxil edilir, mənfi ədədlərin faizini, müsbət
+	//	ədədlərin faizini və 0 - ların faizini tapın.
+
+	//int num, musbetSay = 0, menfisay = 0, sifirSay = 0;
+
+	//for (size_t i = 0; i < 10; i++)
+	//{
+	//	cout << "Eded daxil edin: ";
+	//	cin >> num;
+	//	if (num > 0) musbetSay++;
+	//	else if (num < 0) menfisay++;
+	//	else sifirSay++;
+	//}
+
+	//cout << "Musbetlerin faizi: " << musbetSay / 100.0f * 10 << endl;
+	//cout << "Menfilerin faizi: " << menfisay / 100.0f * 10 << endl;
+	//cout << "Sifirlarin faizi: " << sifirSay / 100.0f * 10 << endl;
+
+	///////////////////////////////////////////////////////////////////////////
+
+
+	/*int size = 15;
+	for (size_t row = 1; row <= size; row++)
+	{
+		for (size_t column = 1; column <= size; column++)
+		{
+			if (column == size || row == size || column == row
+				|| row + column == size+1 || row == 1 || column == 1)
+			{
+				cout << "* ";
+			}
+			else
+			{
+				cout << "  ";
+			}
+		}
+		cout << endl;
+	}*/
+
+
+	//int size = 21;
+
+
+	//(size % 2 == 0) ? size++ : size;
+	//for (size_t row = 1; row <= size; row++)
+	//{
+	//	for (size_t column = 1; column <= size; column++)
+	//	{
+	//		if (column == size || row == size || row == 1 || column == 1
+	//			|| row - 1 == size / 2 || column - 1 == size / 2)
+	//		{
+	//			cout << "* ";
+	//		}
+	//		else
+	//		{
+	//			cout << "  ";
+	//		}
+	//	}
+	//	cout << endl;
+	//}
+
+
+// for ile
+//4. İstənilən ədədin polindrom olub olmamasını yoxlayan proqram yazın.
+
+
+
+
+}

@@ -1,0 +1,48 @@
+#include<iostream>
+
+using namespace std;
+
+
+// global => hecbir scop daxilinde yazilmayan deishen global deishendir
+// program bitdikde silinir
+int a = 10; // global variable
+
+void foo()
+{
+	
+	int a = 100;
+		cout << a << endl;
+	
+}
+
+void main()
+{
+	//// local variable => scop daxilinde yazilmish deishenler o scopun local deishenidir
+	//// scopun sonunda local deishenler ramdan silinir
+
+	//int a = 10; // local
+	//int b = 100;
+	//foo();
+	//int c = 19;
+
+	//{
+	//	
+	//		int a = 100;
+	//	
+	//}
+	////cout << a << endl; // error
+	//size_t i;
+	//for ( i = 0; i < 10; i++)
+	//{
+
+	//}
+	//cout << i << endl;
+	//
+	//if (true)
+	//{
+	//	int d;
+	//}
+	//cout << d << endl;
+
+
+}

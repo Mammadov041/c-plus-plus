@@ -1,0 +1,227 @@
+#include <iostream>
+using namespace std;
+// ----------------------------------------
+// Models
+int globalCarId = 1;
+int globalGaleryId = 1;
+
+
+enum Colors { Green=1, Black, Yellow, White, Red };
+
+struct Date
+{
+	int day = 1;
+	int month = 1;
+	int year = 1969;
+};
+
+struct Car
+{
+	int id = 0;
+	char* marka = nullptr;
+	char* model = nullptr;
+	Date date;
+	Colors color = Colors::White;
+	float price = 0;
+};
+
+
+struct CarGalery
+{
+	int id = 0;
+	char* name = nullptr;
+	char* address = nullptr;
+	Car** cars = nullptr;
+	int carCount = 0;
+};
+// ----------------------------------------------------------
+void showCar(Car* car)
+{
+	cout << "\n\tCar Info\n";
+	cout << "Id: " << car->id << endl;
+	cout << "Marka: " << car->marka << endl;
+	cout << "Model: " << car->model << endl;
+	cout << "Color: " << car->color << endl;
+	cout << "Price: " << car->price << endl;
+	cout << "Date: " << car->date.day
+		<< " " << car->date.month
+		<< " " << car->date.year << endl;
+
+}
+
+void showGalery(CarGalery* carGalery)
+{
+	cout << "\n\t Car Calery\n";
+
+	cout << "Id: " << carGalery->id << endl;
+	cout << "Name: " << carGalery->name << endl;
+	cout << "Address: " << carGalery->address << endl;
+	cout << "\n\t All Cars \n";
+
+	for (size_t i = 0; i < carGalery->carCount; i++)
+		showCar(carGalery->cars[i]);
+}
+
+void deleteCar(Car*& car)
+{
+	delete[] car->marka;
+	delete[] car->model;
+
+	delete car;
+	car = nullptr;
+}
+
+void deleteCarArray(Car**& cars, int carCount)
+{
+	for (size_t i = 0; i < carCount; i++)
+		deleteCar(cars[i]);
+
+	delete[] cars;
+	cars = nullptr;
+}
+
+
+void deletGalery(CarGalery* carGalery)
+{
+	deleteCarArray(carGalery->cars, carGalery->carCount);
+
+	delete[] carGalery->name;
+	delete[] carGalery->address;
+	delete carGalery;
+	carGalery = nullptr;
+}
+
+
+void fillterbyYear(int year, CarGalery* cargalery)
+{
+	for (size_t i = 0; i < cargalery->carCount; i++)
+	{
+		if (cargalery->cars[i]->date.year >= year)
+		{
+			showCar(cargalery->cars[i]);
+		}
+	}
+}
+
+Car** fillterByColor(CarGalery* cargalery, Colors color)
+{
+	int count = 0;
+	for (size_t i = 0; i < cargalery->carCount; i++)
+		if (cargalery->cars[i]->color == color)
+			count++;
+
+
+	Car** arr = new Car * [count];
+
+	for (size_t i = 0; i < cargalery->carCount; i++)
+		if (cargalery->cars[i]->color == color)
+			arr[i] = cargalery->cars[i];
+
+	return arr;
+}
+
+
+Car* createCar()
+{
+	Car* newCar = new Car();
+	newCar->id = globalCarId++;
+
+	int cl;
+	cout << "Secim edin 1->green\n2->black\n3->yellow\n4->White\n5 -Red  ";
+	cin >> cl;
+
+	if (cl >= 1 && cl <= 5)
+		newCar->color = Colors(cl);
+	else
+		newCar->color = Colors::White;
+
+	cout << "Model daxil edin: ";
+	newCar->model = new char[30];
+	cin.getline(newCar->model, 30);
+
+
+	cout << "Marka daxil edin: ";
+	newCar->marka = new char[30];
+	cin.getline(newCar->marka, 30);
+
+	cout << "Date daxil edin (day, month, year): ";
+	cin >> newCar->date.day >> newCar->date.month >> newCar->date.year;
+
+	cout << "Qiymet daxil edin: ";
+	cin >> newCar->price;
+	cin.ignore();
+
+	system("cls");
+
+	return newCar;
+}
+
+//// Evde tamamlayacaqsiniz
+//CarGalery* createGalery()
+//{
+//
+//}
+//
+//CarGalery* createGalery(Car**& cars, int carCount)
+//{
+//
+//}
+
+
+void addCarToCarArray(Car* newCar, Car**& cars, int& carCount)
+{
+	Car** arr = new Car * [carCount + 1];
+	for (size_t i = 0; i < carCount; i++)
+	{
+		arr[i] = cars[i];
+	}
+	arr[carCount] = newCar;
+	carCount++;
+
+	delete[] cars;
+	cars = arr;
+}
+
+
+
+
+void addCarToCarGalery(Car* newCar, CarGalery*& galery)
+{
+	addCarToCarArray(newCar, galery->cars, galery->carCount);
+}
+
+
+
+int main()
+{
+
+	// show car
+	Car* car = new Car{
+		globalCarId++,
+		new char[] {"KIA"},
+		new char[] {"Optima"},
+		Date{10,12,2012},
+		Colors::White,
+		24000
+	};
+
+	// showCar(car);
+
+	CarGalery* galery = new CarGalery{
+		globalGaleryId++,
+		new char[] {"Abudabi"},
+		new char[] {"Babek"},
+		nullptr,
+		0
+	};
+
+	//addCarToCarGalery(car, galery);
+	addCarToCarArray(car, galery->cars, galery->carCount);
+
+	//showGalery(galery);
+	fillterbyYear(2011, galery);
+
+
+
+
+}

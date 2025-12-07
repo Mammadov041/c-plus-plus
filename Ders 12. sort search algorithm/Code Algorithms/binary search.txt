@@ -1,0 +1,58 @@
+#include<iostream>
+using namespace std;
+
+int main()
+{
+	// Binary search => array sort edilmish array olmalidir
+
+	int arr[500]{};
+	const int size = 500;
+	for (size_t i = 0; i < size; i++)
+	{
+		arr[i] = i+1;
+
+	}
+	
+
+	// UnSort array
+	cout << "UnSort Array" << endl;
+	for (size_t i = 0; i < size; i++)
+		cout << arr[i] << " ";
+	cout << endl;
+	cout << endl;
+
+	// Binary search => 
+	int min_index=0, max_index=size-1, mid_index;
+	int search = 1;
+	bool isCheck = false;
+	int count = 0;
+	while (max_index >= min_index)
+	{
+		count++;
+		mid_index = (min_index + max_index) / 2;
+		if (arr[mid_index] == search)
+		{
+			isCheck = true;
+			break;
+		}
+		if (arr[mid_index] > search)
+		{
+			max_index = mid_index - 1;
+		}
+		else
+		{
+			min_index = mid_index + 1;
+		}
+	}
+
+	if (isCheck)
+	{
+		cout << "element tapildi" << endl;
+	}
+	else
+	{
+		cout << "not found" << endl;
+	}
+	cout << count << endl;
+	
+}

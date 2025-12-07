@@ -1,0 +1,149 @@
+#include<iostream>
+
+
+using namespace std;
+
+int main()
+{
+
+	//// Variable => adi type deyeri addresi olcusu olan ramda saxlanilan yaddas sahesidir
+
+	//int age = 10;
+
+	//cout << age << endl;
+	//cout << sizeof age << endl;
+	//cout << &age << endl;
+
+	// ----------------------------------------------------------
+
+	// initalize, assing, define
+	// define => define olunmush deisheni deyer vermeden istifade etmek olmaz
+
+	//int a = 10; // initalize
+	//cout << a << endl;
+	//a = 18;  // assing
+	//cout << a << endl;
+
+	//int b; // define
+	//b = 10;
+	//cout << b << endl;
+
+	//----------------------------------------------------
+	// single line initalize
+
+	//int a=10, b, c=9;
+
+	// ------------------------------------------------------
+
+	// literal => sabit deyerler (10, 25.36)
+
+	//int age = 10;
+	//cout << typeid(age).name() << endl; // deishenin hansi type-da olduqunu bildirilik
+
+	//// ------------------------------------------
+	//// boolalpha  => 
+
+	//cout << boolalpha << true << endl;
+	//cout << false << endl;
+	//cout << false << endl;
+	//cout << false << endl;
+	//cout << noboolalpha << false << endl;
+	//cout << false << endl;
+	// -----------------------------------------------
+	// DATA TYPES => 
+
+	//int a = 2147483647+1;
+	//cout << a << endl;
+
+	/*
+	type modifiers −  Type-formasini deishmek
+
+	signed     => deyeri menfi ve musbet ucun iki yere bolur
+	unsigned   => type-in menfi terefinin olmamasini saglayir
+	short      => kicik hecimli int
+	long       => boyuk hecimli int
+	*/
+
+	//----------------------------------------------------------
+	// OPERATOR and OPERAND
+
+	// QEYD: float ve double ile mod(%) operatoru istifade edile bilmir
+	//cout << 5.32165 % 10 << endl; // olmaz error
+
+
+	/*
+	int + int => int
+	int  + float => float
+	int / int  => int
+	int / float => float
+
+
+	float * double => double
+	*/
+
+	// ---------------------------------------------
+	// increment decrement 
+	//int a = 10; // 
+	//a++; // increment  postfix
+	//a--; // decrement  postfix
+
+	//++a; // increment  prefix
+	//--a; // decrement  prefix
+
+	//int a = 10;
+	//
+	//cout << a++ - ++a + --a + a-- + a++ + a++ << endl;
+	//cout << a << endl;
+
+	// ----------------------------------------------
+
+	// Operator
+
+	// 1. Unar (++, --, !, &)     => yaninda bir operand isteyen operatorlar
+	// 2. Binar (+,-,*,/,>,<,%)    => yaninda iki operand isteyen operatorlar
+	// 3. ternal  ?:     => yaninda 3 operand isteyen operator
+
+
+
+	/*cout << (6 > 5 ?
+		6%2 != 0 ? "salam": "hahaha"
+		:"Sagol") << endl;
+
+	6 > 5 ? cout << "Salam" << endl : cout << "sagol" << endl;*/
+
+	// --------------------------------------------------------
+	// --------------------------------------------------------
+	//// cin => input
+	//double age;
+	//cout << "Daxil edin: ";
+	//cin >> age;
+
+	//int a;
+	//cin >> a;
+
+	//cout << "Cavab: " << age << endl;
+
+
+
+	// TASK 1
+	// Istifadeci iki eded  daxil edir bu iki 
+	// ededin ededi ortasini tapib ekrana cixarin
+
+
+
+	// Task 2
+	// istifadeci Yasini daxil edir  yasi 30 kicikdirse ona gencsiniz
+	// 30-dan boyukdurse yaslisiniz deyilsiun (ternaly operator ile)
+
+	/*
+	Tapşırıq 3:
+	İstifadəçi klaviaturadan telefon danışığının başlama və bitmə müddətini (saat, dəqiqə, saniyə) daxil
+	edir. Bir dəqiqənin qiyməti 30 qəpik olarsa, danışığın qiymətini hesablayın.
+	*/
+}
+
+// sizeof variable  => deishenin olcusunu bize veren operatordur
+// & => address of operator => deishenin ram uzerindeki addressini bize verir
+
+
+

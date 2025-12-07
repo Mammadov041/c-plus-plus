@@ -1,0 +1,114 @@
+
+
+#include <iostream>
+using namespace std;
+
+void fill(int ** arr, int n, int m)
+{
+
+	for (size_t i = 0; i < n; i++)
+	{
+		for (size_t j = 0; j < m; j++)
+		{
+			arr[i][j] = (i + 1) * 10 + (j + 1);
+		}
+	}
+}
+void print(int** arr, int n, int m)
+{
+	for (size_t i = 0; i < n; i++)
+	{
+		for (size_t j = 0; j < m; j++)
+		{
+			cout << arr[i][j] << " ";
+		}
+		cout << endl;
+	}
+}
+
+
+
+
+char find(const char* str)
+{
+	int count=0;
+	int maxCount = 0;
+	char symbol;
+	
+	int len = strlen(str);
+	for (size_t i = 0; i < len; i++)
+	{
+		for (size_t j = i; j < len; j++)
+		{
+			if (str[i] == str[j])
+			{
+				count++;
+			}
+		}
+		if (count > maxCount)
+		{
+			maxCount = count;
+			symbol = str[i];
+		}
+		count = 0;
+	}
+
+	return symbol;
+}
+
+
+void pigLatin(char*& str)
+{
+	int len = strlen(str);
+	int newLen = len + 3;
+	char* newText = new char[newLen];
+
+	for (size_t i = 1; i < len; i++)
+	{
+		newText[i - 1] = str[i];
+	}
+	newText[len - 1] = str[0];
+	newText[newLen - 3] = 'a';
+	newText[newLen - 2] = 'y';
+	newText[newLen - 1] = '\0';
+	delete[] str;
+	str = newText;
+}
+
+
+
+int main()
+{
+	
+	/*
+	8. N x M ölçülü massivi elə ikirəqəmli ədədlərlə doldurun ki , birinci
+	rəqəm sətirin, ikinci rəqəm sütuun nömrəsini göstərsin.
+	
+	11. Cümlədə ən çox hansı hərfin işləndiyini tapan
+	funksiya yazın.
+	*/
+
+	//Task 8:
+	//int n = 5;
+	//int m = 5;
+
+	//int** arr = new int* [n];
+	//for (size_t i = 0; i < n; i++)
+	//	arr[i] = new int[m];
+
+	//fill(arr, n, m);
+	//print(arr, n, m);
+
+
+	//cout << find("Cavid") << endl;
+
+
+	char* str = new char[] {"Salam"};
+	cout << str << endl;
+
+	pigLatin(str);
+	cout << str << endl;
+
+
+}
+

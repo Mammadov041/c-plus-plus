@@ -1,0 +1,124 @@
+#include <iostream>
+
+using namespace std;
+
+
+
+struct Date
+{
+	int _day;
+	int _month;
+	int _year = 1969;
+
+
+	// Default constructor
+	Date()
+	{
+		_day = 1;
+		_month = 1;
+		_year = 1969;
+		cout << "Hakuna Matata" << endl;
+	}
+
+	// Parametli constructor
+	Date(int day, int month, int year)
+	{
+		_day = day;
+		_month = month;
+		_year = year;
+		cout << "Parametli constructor" << endl;
+
+	}
+
+	// Parametli constructor
+	Date(int day, int month)
+	{
+		_day = day;
+		_month = month;
+
+		cout << "Parametli ikinci constructor" << endl;
+
+	}
+};
+
+
+struct Animal
+{
+	char* _name;
+	char* _Categoty;
+	int _age;
+	bool _IsHome;
+
+	Animal(const char*name, const char*Category, int age, bool isHome)
+	{
+		cout << "Const parametrli Constructor" << endl;
+		int len = strlen(name);
+		_name = new char[len+1];
+		for (size_t i = 0; i < len; i++)
+			_name[i] = name[i];
+		
+		_name[len] = '\0';
+		// ----------------------------------
+		int len_2 = strlen(Category);
+		_Categoty = new char[len_2 + 1];
+		for (size_t i = 0; i < len_2; i++)
+			_Categoty[i] = Category[i];
+		_Categoty[len_2] = '\0';
+
+		// ------------------------------------------------
+		_age = age;
+		_IsHome = isHome;
+	}
+
+	Animal(char* name, char* Category, int age, bool isHome)
+	{
+		cout << "parametrli Constructor" << endl;
+
+		_name = name;
+		_Categoty = Category;
+		// ------------------------------------------------
+		_age = age;
+		_IsHome = isHome;
+	}
+
+};
+
+
+
+int main()
+{
+	// constructor => structin objectini yaradan funksiya
+
+
+	// Date date; // default constructor caxrilir
+	// cout << date._day << endl;
+
+	/*Date _date(3.6, 8, 2004);
+	cout << _date._day << endl;
+	cout << _date._month << endl;
+	cout << _date._year<< endl;*/
+
+
+
+
+	/*Date _date(3.6, 8);
+	cout << _date._day << endl;
+	cout << _date._month << endl;
+	_date._year = 2004;
+	cout << _date._year << endl;*/
+	/// ------------------------------------------------------
+	// heap de yaradilmasi cagrilmasi
+	// Default constructor
+	//Date* date = new Date();
+
+	//Date* _date = new Date(3, 8, 2004);
+	//Date* __date = new Date(3, 8);
+
+
+	Animal dog("Mestan", "Dog", 1, true);
+
+	cout << dog._Categoty << endl;
+
+	Animal _dog(new char[] {"Mestan"}, new char[] {"Dog"}, 1, true);
+}
+

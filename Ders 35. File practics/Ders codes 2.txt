@@ -1,0 +1,220 @@
+#include <iostream> 
+#include<string>
+using namespace std;
+
+
+struct Person
+{
+private:
+	char* _name;
+	char* _surname;
+	char* _email;
+	char* _password;
+	int _age;
+public:
+	Person() {}
+
+	Person(const char* name, const char* surname, const char* email, const char* pass, int age)
+	{
+		setName(name);
+		setSurname(surname);
+		setEmal(email);
+		setPassword(pass);
+		setAge(age);
+	}
+
+	void setName(const char* name)
+	{
+		int len = strlen(name);
+		this->_name = new char[len + 1];
+		for (size_t i = 0; i < len; i++)
+			this->_name[i] = name[i];
+
+		this->_name[len] = '\0';
+	}
+	void setSurname(const char* surname)
+	{
+		int len = strlen(surname);
+		this->_surname = new char[len + 1];
+		for (size_t i = 0; i < len; i++)
+			this->_surname[i] = surname[i];
+
+		this->_surname[len] = '\0';
+	}
+	void setEmal(const char* email)
+	{
+		int len = strlen(email);
+		this->_email = new char[len + 1];
+		for (size_t i = 0; i < len; i++)
+			this->_email[i] = email[i];
+
+		this->_email[len] = '\0';
+	}
+	void setPassword(const char* pass)
+	{
+		int len = strlen(pass);
+		this->_password = new char[len + 1];
+		for (size_t i = 0; i < len; i++)
+			this->_password[i] = pass[i];
+
+		this->_password[len] = '\0';
+	}
+	void setAge(int age)
+	{
+		this->_age = age;
+	}
+
+	const char* getName()
+	{
+		return this->_name;
+	}
+	const char* getPassword()
+	{
+		return this->_password;
+	}
+	const char* getEmail()
+	{
+		return this->_email;
+	}
+	const char* getSurname()
+	{
+		return this->_surname;
+	}
+	const int getAge()
+	{
+		return this->_age;
+	}
+
+
+	void show()
+	{
+		cout << this->_name << " " << this->_surname << " " << this->_email << " " << this->_password << " " << this->_age << endl;
+	}
+};
+
+
+
+int main()
+{
+	/*
+		1. Istifadeci arrayin olcusunu ve daxilinde olacaq maksmum ve minimum deyerleri daxil edir
+
+		arrayin icini bu araliqda random ededler ile doldurmali ve arrayi file binary formatda yazmalisiniz.
+
+		than: Daha sonra file-dan yazdiqiniz melumatlari geri oxumalisiniz
+
+	*/
+
+
+
+	/*
+	TASK 2:
+		Personstructi yaradiriq
+		name
+		surname
+		age
+		email
+		password
+
+		olur
+		------------------------
+		Person listi
+
+		MENU
+		Yeni person yarat
+		Personlara bax
+		Personlari file yaz
+
+		Cixis
+	*/
+
+
+	Person** allPersons = new Person * [20];
+	int count = 0;
+
+
+	FILE* r;
+	fopen_s(&r, "allPersons.txt", "r");
+
+	int select;
+
+	while (true)
+	{
+		cout << "secim edin: ";
+		cin >> select;
+		cin.ignore();
+
+		if (select == 1)
+		{
+			char* name = new char[255];
+			char* surname = new char[255];
+			char* email = new char[255];
+			char* password = new char[255];
+			int age;
+
+			cout << "Adinizi daxil edin: ";
+			cin.getline(name, 255);
+			cout << "Soyadinizi daxil edin: ";
+			cin.getline(surname, 255);
+			cout << "Emailinizi daxil edin: ";
+			cin.getline(email, 255);
+			cout << "PAsswordunuzu daxil edin: ";
+			cin.getline(password, 255);
+
+			cout << "Yashinizi daxil eidn: ";
+			cin >> age;
+
+			Person* newPerson = new Person(name, surname, email, password, age);
+			allPersons[count] = newPerson;
+			count++;
+
+		}
+		else if (select == 2)
+		{
+			for (size_t i = 0; i < count; i++)
+			{
+				allPersons[i]->show();
+			}
+		}
+		else if (select == 3)
+		{
+			FILE* f;
+			fopen_s(&f, "allPersons.txt", "w");
+			if (f != nullptr)
+			{
+				for (size_t i = 0; i < count; i++)
+				{
+					fputs(allPersons[i]->getName(), f);
+					putc(' ', f);
+					fputs(allPersons[i]->getSurname(), f);
+					putc(' ', f);
+					fputs(allPersons[i]->getEmail(), f);
+					putc(' ', f);
+					fputs(allPersons[i]->getPassword(), f);
+					putc(' ', f);
+
+					string a = to_string(allPersons[i]->getAge());
+					fputs(a.c_str(), f);
+					putc('\n', f);
+				}
+
+
+				fclose(f);
+			}
+
+
+
+		}
+		else if (select == 0)
+		{
+
+		}
+		else
+		{
+			cout << "!!! Secim yanlinshdir !!!" << endl;
+		}
+
+	}
+
+
+}

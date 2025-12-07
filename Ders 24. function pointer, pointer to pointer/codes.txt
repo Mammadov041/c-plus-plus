@@ -1,0 +1,61 @@
+#include <iostream>
+#include <cassert>
+using namespace std;
+int mystrtonum(const char* str) 
+{
+	int num = 0;
+	int len = strlen(str);
+	for (size_t i = 0; i < len; i++)
+	{
+			if (!(int(str[i]) > 47 && int(str[i]) < 58))
+				throw exception("Herf reqeme cevrile bilmez");
+		num = (num * 10) + (int(str[i]) - 48);
+	}
+
+	return num;
+}
+
+char* mynumtostr(int number) // 123
+{
+	int len = 0;
+	for (size_t i = number; i > 0; i/=10)
+			len++;
+	
+	char* text = new char[len + 1];
+
+	for (size_t i = 0; i < len; i++)
+	{
+		text[len - i - 1] = (number % 10) + 48;
+		number /= 10;
+	}
+	text[len] = '\0';
+	return text;
+}
+
+int main()
+{
+
+	/*
+	7. int mystrtonum(char *str); - funksiya sətiri rəqəmə
+çevirir və həmin rəqəmi qatarır.
+*/
+
+	char* text = new char[4] {'8','0','0','\0'};
+
+	int a = mystrtonum("12a345");
+
+	cout << a << endl;
+	
+/*
+
+8. char* mynumtostr (int number); - funksiya rəqəmi
+sətirə çevirir və sətirə pointer qaytarır.	
+	*/
+
+	//char* text = mynumtostr(125);
+
+	//cout << text[2] << endl;
+
+
+}
+

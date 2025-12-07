@@ -1,0 +1,73 @@
+#include <iostream>
+
+using namespace std;
+void TopluYazma(const char * str, FILE*f)
+{
+
+	int len = strlen(str);
+	for (size_t i = 0; i < len; i++)
+	{
+		putc(str[i], f);
+	}
+
+}
+int main()
+{
+
+	//FILE* r;
+	//fopen_s(&r, "Rovshen.txt", "w");
+
+	//char* name = new char[] {"Hakuna Matata"};
+
+	//if (r != 0)
+	//{
+	//	// for (size_t i = 0; name[i] != '\0'; i++)
+	//	// {
+	//	// 	putc(name[i], r);
+	//	// }
+	//	// fputs(name, r);
+	//	// TopluYazma(name, r);
+	//	fclose(r);
+	//}
+	//// =============================================================================
+
+	//FILE* r;
+	//fopen_s(&r, "Rovshen.txt", "r");
+
+	//char* name = new char[100];
+	//char* name2 = new char[100];
+
+	//if (r != 0)
+	//{
+
+	//	fgets(name, 100, r); // setiri butov oxuyur
+	//	fgets(name2, 100, r);
+	//	fclose(r);
+	//}
+
+	//cout << name << endl;
+	//cout << name2 << endl;
+	//-----------------------------------------------------------------------
+	//-----------------------------------------------------------------------
+	// byte format
+	FILE* r;
+	fopen_s(&r, "Rovshen.bin", "rb");
+
+	///*char* name = new char[] {"Hakuna Matata"};*/
+	//int* arr = new int[9] {1, 2, 3, 4, 5, 6, 7, 8, 9};
+	//if (r != 0)
+	//{
+	//	fwrite(arr, sizeof(int),9, r);
+
+	//	fclose(r);
+	//}
+
+	/*int* arr = new int[9];
+	fread(arr, sizeof(int), 5, r);
+
+	for (size_t i = 0; i < 9; i++)
+	{
+		cout << arr[i] << " ";
+	}*/
+
+}

@@ -1,0 +1,85 @@
+#include <iostream>
+
+using namespace std;
+
+// OOP  => Ozunde 4 esas prinsipi birleshdiren Object yonumlu paradiqmadir
+
+// 1. inheritence (toreme) (Miras alma)
+// 2. Encapsulation  (qorumaya alma)
+// 3. Polymorphsm
+// 4. Abstraction
+
+
+// Inheritance => bir classin diger classdan toremesi ve onun field ve memberlerini ozune goturmesi
+
+struct Person // BASE
+{
+	char* name;
+	char* surname;
+	int age;
+	char* gender;
+
+	Person()
+	{
+		cout << "Person default constructor" << endl;
+	}
+
+	Person(char* name, char* surname, int age, char* gender)
+	{
+		this->name = name;
+		this->surname = surname;
+		this->age = age;
+		this->gender = gender;
+
+
+		cout << "Person Constructor with param" << endl;
+	}
+
+};
+
+
+// derived
+struct Student : public Person
+{
+	int* marks;
+
+	// Aftomatiq Person-in default constructoru ishleyecek
+	Student() {
+		cout << "Student default constructor" << endl;
+	}
+
+
+	
+	Student(char* name, char* surname, int age, char* gender, int* marks) : Person(name, surname, age, gender)
+	{
+		
+		this->marks = marks;
+
+		cout << "Student Constructor with param" << endl;
+	}
+};
+
+// derived
+struct Teacher : public Person
+{
+	float salary;
+
+	Teacher(char* name, char* surname, int age, char* gender, float salary)
+	{
+		this->name = name;
+		this->surname = surname;
+		this->age = age;
+		this->gender = gender;
+		this->salary = salary;
+	}
+};
+
+
+int main()
+{
+	//Student st;
+	Student st(new char[] {"I"}, new char[] {"A"}, 19, new char[] {"k"}, new int[3] {10, 11, 12});
+	
+
+
+}

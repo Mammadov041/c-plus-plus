@@ -1,0 +1,184 @@
+#include<iostream>
+
+using namespace std;
+
+
+template <typename T>
+void append(T*& oldArray, int& size, T newElement)
+{
+	T* newArray = new T[size + 1];
+	for (size_t i = 0; i < size; i++)
+	{
+		newArray[i] = oldArray[i];
+	}
+	newArray[size] = newElement;
+	size++;
+
+	delete[] oldArray;
+	oldArray = newArray;
+}
+
+
+template <typename T>
+bool insertByIndex(T*& arrPtr, int& n, int index, T element)
+{
+	if (index >= n || index < 0) return false;
+
+
+	T* newArray = new T[n + 1];
+	for (size_t i = 0; i < index; i++)
+		newArray[i] = arrPtr[i];
+
+	newArray[index] = element;
+
+	for (size_t i = index + 1; i < n + 1; i++)
+		newArray[i] = arrPtr[i - 1];
+
+	delete[] arrPtr;
+	arrPtr = newArray;
+	n++;
+	return true;
+}
+
+
+
+template <typename T>
+bool deleteByIndex(T*& arrPtr, int& n, int index)
+{
+	if (index >= n || index < 0) return false;
+
+	T* newArray = new T[n - 1];
+	for (size_t i = 0; i < index; i++)
+		newArray[i] = arrPtr[i];
+
+	for (size_t i = index + 1; i < n; i++)
+		newArray[i - 1] = arrPtr[i];
+
+	delete[] arrPtr;
+	arrPtr = newArray;
+	n--;
+	return true;
+}
+
+template <typename T>
+bool pop(int*& arrPtr, int& n)
+{
+	if (n == 0) return false;
+
+	n--;
+	T* newArray = new T[n];
+	for (size_t i = 0; i < n; i++)
+		newArray[i] = arrPtr[i];
+
+	delete[] arrPtr;
+	arrPtr = newArray;
+	return true;
+}
+
+template <typename T>
+bool remove(T*& arrPtr, int& n, T element)
+{
+	bool isCheck = false;
+	size_t findIndex;
+	for (size_t i = 0; i < n; i++)
+	{
+		if (arrPtr[i] == element)
+		{
+			isCheck = true;
+			findIndex = i;
+			break;
+		}
+	}
+
+	if (isCheck == false) return false;
+	//-------------------------------------------------------
+	
+	return deleteByIndex<int>(arrPtr, n, findIndex);
+}
+
+void printArray(int*& arr, size_t size)
+{
+	if (size == 0)
+	{
+		cout << "Array boshdur" << endl;
+		return;
+	}
+
+	for (size_t i = 0; i < size; i++)
+	{
+		cout << arr[i] << " ";
+	}
+	cout << endl;
+}
+
+void main()
+{
+
+
+
+	//* TASK 2:
+	int size = 0;
+	int* arr = new int[size];
+	int element;
+	int index;
+	while (true)
+	{
+		int select;
+		cout << "1) print\n2)  append\n3)insertByIndex\n4) deleteByIndex\n5) bool pop \n6)remove\n0) exit\n";
+		cin >> select;
+		if (select == 1)
+		{
+			printArray(arr, size);
+		}
+		else if (select == 2)
+		{
+			int element;
+			cout << "Yeni element elave edin: ";
+			cin >> element;
+			append<int>(arr, size, element);
+		}
+		else if (select == 3)
+		{
+
+			cout << "Yeni element elave edin: ";
+			cin >> element;
+			cout << "Index daxil edin: ";
+			cin >> index;
+			auto a = insertByIndex<int>(arr, size, index, element);
+			if (a == false) cout << "Eelement elave edile bilmedi" << endl;
+			else if (a == true) cout << "Eelement elave edildi" << endl;
+		}
+		else if (select == 4)
+		{
+			cout << "Index daxil edin: ";
+			cin >> index;
+			bool a = deleteByIndex<int>(arr, size, index);
+			if (a == false) cout << "Eelement siline  bilmedi" << endl;
+			else if (a == true) cout << "Eelement silindi" << endl;
+		}
+		else if (select == 5)
+		{
+			bool a = pop<int>(arr, size);
+			if (a == false) cout << "Eelement siline  bilmedi" << endl;
+			else if (a == true) cout << "Eelement silindi" << endl;
+		}
+		else if (select == 5)
+		{
+			cout << "Yeni element elave edin: ";
+			cin >> element;
+			bool a = remove<int>(arr, size, element);
+			if (a == false) cout << "Eelement siline  bilmedi" << endl;
+			else if (a == true) cout << "Eelement silindi" << endl;
+		}
+		else if (select == 0)
+		{
+			break;
+		}
+		else if (select == 11)
+		{
+
+		}
+	}
+
+
+}

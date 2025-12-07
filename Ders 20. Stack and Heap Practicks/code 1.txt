@@ -1,0 +1,46 @@
+#include <iostream>
+
+using namespace std;
+
+// pointer to const value
+// const pointers
+// const pointer to a const value
+
+int main()
+{
+	// pointer to const value
+	// 
+	// // int number = 10;
+	// const int number = 10;
+	// int data = 42;
+	// const int* ptr = &number;
+	// 
+	// // *ptr = 100; error
+	// ptr = &data;
+
+
+
+
+	// int number = 10;
+	// int data = 42;
+	// 
+	// int* const ptr = &number;
+	// 
+	// // ptr = &data; error
+	// *ptr = 100;
+	// 
+	// cout << number << endl;
+
+
+
+
+	////  const pointer to a const value
+
+	// const int number = 10;
+	// int data = 42;
+	// 
+	// const int* const  ptr = &number;
+
+	// ptr = &data; // error
+	// *ptr = 100;  // error
+}

@@ -1,0 +1,75 @@
+#include<iostream>
+
+
+using namespace std;
+
+
+void main()
+{
+	
+	// C ctyle string
+
+	
+	// int arr[]{ 1,2,3,4,5,6,7,8,9,10 };
+
+	// => \0 <= null terminator
+	// char text[6]{ 'S','a','l', 'a','m', '\0'};
+	
+	
+	// for (size_t i = 0; i < 5; i++)
+	// {
+	// 	cout << text[i];
+	// }
+	   
+	// cout << text << endl;
+	
+	 //for (char* i = text; *i != '\0'; i++)
+	 //{
+	 //	cout << *i;
+	 //}
+	// ---------------------------------------------------
+	//// way 1
+	//// char text[]{ 'S','a','l', 'a','m'};
+	// char text[6]{ 'S','a','l', 'a','m', '\0'};
+	// cout << text << endl;
+
+	// ----------------------------------------------------
+	//// way 2
+	//// char text[] = "Salam";
+	// char text[]{ "Salam" };
+	// cout << text << endl;
+
+	//// way 4
+	//
+	//const char* text = "Salam";
+	//cout << text << endl;
+
+
+	//// HEAP
+
+	//char* text = new char[6] { 'S', 'a', 'l', 'a', 'm', '\0'};
+	//char* name = new char[6] { "Salam"};
+
+	//cout << name << endl;
+	// -----------------------------------------------------------
+	//char* text = new char[] { "lkbgerlkdbfelkbdbflkblblkbljlkjlkbjlkbjlkjblkbjlkjbklblkjblkbkjbkjbkjbbjkblkjblkjlkjbkblkljbkjblkjblknbljnbkjsfdjnbkfdblkjdfsbjlkfslkjbfdsbkjlfdsbkjlfdslkjbdsfblkjdfsblkjfdsbkjlfsnbkjdkjnbdnjbdjnbkbkjfdsblkfdsbkjsnbcsknb csnblkjcslnbkcsdkjnbdcsnkjcdsnkjdcskjnbdcsjnkbdsjnbksdknl"};
+
+	// cout << text[2] << endl;
+	// cout << &text[2] << endl; // ikiden nullterminatora qeder gedir
+	
+
+
+	// // symbollarin sayinin oyrenilmesi yolu 1
+	// int len = 0;
+	// for (char* i = text; *i != '\0'; i++)
+	// {
+	// 		len++;
+	// }
+
+	//// yol 2
+	//int len = strlen(text);
+	//cout << len << endl;
+
+
+
+}

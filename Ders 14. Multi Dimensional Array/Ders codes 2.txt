@@ -1,0 +1,112 @@
+#include <iostream>	
+#include<iomanip>
+
+using namespace std;
+
+void main()
+
+{
+
+	//{
+		//srand(time(NULL));
+		//int min = -5, max = 10;
+		//const int size = 20;
+		//int arr[size]{};
+		//for (size_t i = 0; i < size; i++)
+		//{
+		//	arr[i] = min + rand() % (max - min);
+		//	cout << arr[i] << " ";
+		//}
+		//cout << endl;
+	//
+	//	// 
+	//	int istart;
+	//	int maxcount = 0;
+	//	int findMax = 0;
+	//	for (size_t i = 0; i < 20; i++)
+	//	{
+	//		if (arr[i] <= 0) continue;
+	//
+	//		maxcount = 0;
+	//		for (size_t j = i; j < 20; j++)
+	//		{
+	//			if (arr[j] > 0)
+	//			{
+	//				maxcount++;
+	//			}
+	//			else if (arr[j] <= 0)
+	//			{
+	//				break;
+	//			}
+	//		}
+	//
+	//		if (findMax <= maxcount)
+	//		{
+	//			istart = i;
+	//			findMax = maxcount;
+	//		}
+	//	}
+	//
+	//	for (size_t i = istart; i < istart + findMax; i++)
+	//	{
+	//		cout << arr[i] << " ";
+	//	}
+	//	cout << endl;
+	//	cout << istart << endl;
+	//	cout << findMax << endl;
+
+
+	///*
+	//3. 0 və 100 aralığında rəqəmlərlə dolmuş, ölçüsü 10 olan
+	//massiv yaradın. Massivin ədədi ortasına ən yaxın olan
+	//elementi tapan program yazın.
+	//*/
+	//srand(time(NULL));
+	//int min = 0, max = 100;
+	//const int size = 10;
+	//float elementCem = 0;
+	//int arr[size]{};
+	//for (size_t i = 0; i < size; i++)
+	//{
+	//	arr[i] = min + rand() % (max - min);
+	//	cout << arr[i] << " ";
+	//	elementCem += arr[i];
+	//}
+	//cout << endl;
+
+	//float edediOrta = elementCem / size;
+	//cout << "Ededi orta: " << edediOrta << endl;
+
+	//int maxElement = arr[0];
+
+	//for (size_t i = 0; i < size; i++)
+	//{
+	//	if (maxElement <= arr[i])
+	//	{
+	//		maxElement = arr[i];
+	//	}
+	//}
+
+	//int ferq = edediOrta - arr[0];
+	//int yaxin_eded = edediOrta;
+	//for (size_t i = 0; i < size; i++)
+	//{
+	//	if ((edediOrta - arr[i]) < ferq && (edediOrta - arr[i]) > 0)
+	//	{
+	//		ferq = edediOrta - arr[i];
+	//		yaxin_eded = arr[i];
+	//	}
+	//	else if((arr[i] - edediOrta) < ferq && (arr[i] - edediOrta) > 0)
+	//	{
+	//		ferq = arr[i] - edediOrta;
+	//		yaxin_eded = arr[i];
+	//	}
+	//}
+
+
+	//cout << endl;
+	//cout << endl;
+	//cout << yaxin_eded << endl;
+
+
+}

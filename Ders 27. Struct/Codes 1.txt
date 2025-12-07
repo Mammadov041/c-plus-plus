@@ -1,0 +1,64 @@
+#include <iostream>
+using namespace std;
+
+
+struct Person
+{
+	int age;
+	char* name;
+	char* surname;
+};
+
+
+
+
+int main()
+{
+	// // // // // // // // // // // // // // // 
+	// Struct => user define data type
+	//	Bir nece data type ozunde birleshdiren ozude bir data type-dir
+	//  C programlashdirma dilinde struct-in icinde method(function) olmur, C++  olur
+
+
+	// Class ve struct  ferqi
+	// 1. Structin field-leri default olaraq publicdir , class-da ise private
+
+	// Struct daxilindeki butun  deishenler ve methodlar,  hamisi MEMMBER adlanir
+	// Struct daxilindeki deishenler FIELD  adlanir
+	// Struct dailindeki functions  METHOD
+
+
+	// Access modifiers
+	// public      => Heryerden muraciet edile bilir. Class daxilinde, Object uzerinde, Toremelerinde ve onlarin objectinde
+	// private     => Ancaq ve ancaq Structin oz daxilinde istifade edile bilir
+	// protected   => structin oz daxilinde ve birde Toremelerin daxilinde istifade ucundur, Object uzerinden Catmaq olmur
+
+
+
+
+	// // Object || instace
+	// Person vusal;
+	// 
+	// vusal.age = 19;
+	// vusal.name = new char[] {"Vusal"};
+	// vusal.surname = new char[] {"Ceferli"};
+	// 
+	// cout << vusal.age << endl;
+	// 
+	// 
+	// 
+	// 
+	// 
+	// Person cavid;
+	// cavid.age = 25;
+	// cavid.name = new char[] {"Cavid"};
+	// cavid.surname = new char[] {"Atamoghlaov"};
+	// ------------------------------------------------------------------
+
+	Person* person = new Person();
+	person->age = 19;
+	person->name = new char[] {"Vusal"};
+	person->surname = new char[] {"Ceferli"};
+
+}
+

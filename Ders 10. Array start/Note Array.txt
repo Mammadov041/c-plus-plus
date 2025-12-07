@@ -1,0 +1,16 @@
+*** Advantages of an Array in C++ ***
+//   *** C++ da Array-in musbet cehetleri ***
+//
+//	1) Random access of elements using array index.
+//	2) Use of less line of code as it creates a single array of multiple elements.
+//	3) Easy access to all the elements.
+//	4) Traversal through the array becomes easy using a single loop.
+//	5) Sorting becomes easy as it can be accomplished by writing less line of code.
+//
+//
+//
+//	*** Disadvantages of an Array in C++ ***
+//	*** C++ da Array-in menfi cehetleri ***
+// 
+//	1) Fixed size. (Static Array, Dynamic Array)
+//	2) Insertionand deletion of elements can be costly since the elements are needed to be managed in accordance with the new memory allocation.

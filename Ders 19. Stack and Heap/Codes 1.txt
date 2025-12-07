@@ -1,0 +1,114 @@
+#include <iostream>
+
+using namespace std;
+void fillArray(int* myArray, int size, int min = 0, int max = 10)
+{
+	for (size_t i = 0; i < size; i++)
+		myArray[i] = min + rand() % (max - min);
+}
+void printArray(int* myArray, int size)
+{
+	for (size_t i = 0; i < size; i++)
+		cout << myArray[i] << " ";
+	cout << endl;
+
+}
+
+
+int* add_to_end(int* oldArray, int *size, int newElement)
+{
+
+	int* newArray = new int[*size + 1];
+	for (size_t i = 0; i < *size; i++)
+	{
+		newArray[i] = oldArray[i];
+	}
+	newArray[*size] = newElement;
+
+	delete[] oldArray;
+	oldArray = nullptr;
+	(*size)++;
+
+	return newArray;
+
+}
+
+int main()
+{
+	// Pointer => ozunde address saxlaya bilen data type
+
+	// Stack and Heap
+
+	// new       => heap-de yer ayira bilirik.(ayrilmish yerin addressini bize qaytarir)
+	// delete    => Heapde ayrilmish deishenin yerini silmey
+	// delete[]  => heapde ayrilmish arrayin yerini silmey
+
+
+	////double* a = new double; // define
+	//double* a = new double(136.369); // initalize
+
+	//cout << a << endl;
+	//cout << *a << endl;
+
+
+	//// Array yaratmaq
+	//size_t  c = 25000000;
+	//int* arr = new int[c];
+	//system("pause");
+
+
+	// Delete
+	// Memory leak problem
+	/*int* a = new int(15);
+
+	delete a;
+
+	a = new int(15);
+	delete a;*/
+
+	//int* arrrrr = new int[100000000];
+	//delete[] arrrrr;
+
+	//////////////////////////////////////////////////////
+
+	// int size = 5;
+	// int* arr = new int[size];
+	   
+	// 
+	// fillArray(arr, size);
+	// printArray(arr, size);
+
+
+
+
+	/////////////////////////////////////////////////////////////////////////
+	// dynamic => 
+
+
+	int size = 10;
+	int* arr = new int[size];
+
+	fillArray(arr, size);
+	printArray(arr, size);
+
+
+	
+
+
+
+	arr = add_to_end(arr, &size, 136);
+
+
+
+	printArray(arr, size);
+
+
+
+
+
+
+
+
+
+
+}

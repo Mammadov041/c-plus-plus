@@ -1,0 +1,217 @@
+#include<iostream>
+#include <list>
+#include<conio.h>
+using namespace std;
+
+
+
+int main()
+{
+	//4. İstifadəçi rəqəm daxil edir(1dən - 9 rəqəmliyə kimi ola bilər).
+	// Onun neçə rəqəmdən ibarət olduğunu tapın.Maximum 2 dəyişən istifadə edə bilərsiniz.
+
+	// int num;
+	// cout << "Eded daxile din: ";
+	// cin >> num;
+	// 
+	// (num >= 1 && num < 10) && cout << "Bir reqemlidir" << endl;
+	// (num >= 10 && num < 100) && cout << "Iki reqemlidir" << endl;
+	// (num >= 100 && num < 1000) && cout << "Uc reqemlidir" << endl;
+	// (num >= 1000 && num < 10000) && cout << "Dor reqemlidir" << endl;
+	// (num >= 10000 && num < 100000) && cout << "Bes reqemlidir" << endl;
+	// (num >= 100000 && num < 1000000) && cout << "Alti reqemlidir" << endl;
+	// (num >= 1000000 && num < 10000000) && cout << "Yeddi reqemlidir" << endl;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	//	5. İstifadəçi 3 ədəd daxil edir.Proqram, əgər birinci ədəd o birilərdən böyükdürsə F, ikinci ədəd
+	//	böyükdürsə S, üçüncü ədəd böyükdürsə T, bütün ədədlər bərabərdirsə E, qalan başqa hallarda
+	//	N çap olunsun.
+
+	//int num_1, num_2, num_3;
+	//cout << "3 eded ardicil daxil edin: ";
+	//cin >> num_1 >> num_2 >> num_3;
+
+	//((num_1 > num_2 && num_1 > num_3) && cout << "F" << endl) || 
+	//((num_2 > num_1 && num_2 > num_3) && cout << "S" << endl) || 
+	//((num_3 > num_1 && num_3 > num_2) && cout << "T" << endl) || 
+	//((num_3 == num_1 && num_3 == num_2) && cout << "E" << endl) || cout << "N" << endl;
+
+
+
+
+
+
+
+
+	////	6. İstifadəçi 6 rəqəmli ədəd daxil edir.Tək yerdə duran ların cəmi cüt yerdə duranların cəmindən
+	////	çoxdursa, Tək yerdə duranları çap edin, və ya əksinə.
+
+	//int number;
+	//cout << "Eded  daxil edn: ";
+	//cin >> number; // 123456
+
+	//int num_1 = number / 100000;
+	//int num_2 = (number / 10000) % 10;
+	//int num_3 = (number / 1000) % 10;
+	//int num_4 = (number / 100) % 10;
+	//int num_5 = (number / 10) % 10;
+	//int num_6 = number % 10;
+
+	//int cutYerCem = num_2 + num_4 + num_6;
+	//int tekYerCem = num_1 + num_3 + num_5;
+
+	//((tekYerCem > cutYerCem) && (cout << num_1 << num_3 << num_5 << endl)) || 
+	//	(cout << num_2 << num_4 << num_6 << endl);
+
+
+	//2. İstifadəçi 1 - 20 arası ədəd daxil edir.Ədəd sadədirsə S, mürəkkəbdirsə M çap olunsun.
+	//	(Sadə ədədlər yalnız özünə və 1 - ə bölünən ədədlərdir)
+	//int number;
+	//cout << "Eded daxile edin: ";
+	//cin >> number;
+
+	//bool  result = !(number % 2 == 0 || number % 3 == 0 || number % 5 == 0 || number % 7 == 0) 
+	//	|| number == 2 || number == 3 || number == 5 || number == 7;
+
+	//(result) && cout << "S" << endl || cout << "M" << endl;
+
+	// --------------------------------------------------------------------------------------------------------
+	// --------------------------------------------------------------------------------------------------------
+	// --------------------------------------------------------------------------------------------------------
+
+	/*
+	8. İstifadəçi beşrəqəmli ədəd daxil edir, əgər ədədin bütün rəqəmləri sadədirsə, istifadəçiyə
+		bu haqda məlumat verilir. (sadə rəqəmlər - yalnız 1 - ə və özünə bölünə bilən ədədlər)
+		*/
+		/*
+		int number;
+		cout << "Eded  daxil edin (5): ";
+		cin >> number;
+
+		int num_1 = number / 10000;
+		int num_2 = (number / 1000) % 10;
+		int num_3 = (number / 100) % 10;
+		int num_4 = (number / 10) % 10;
+		int num_5 = number % 10;
+
+		if ((num_1 == 2 || num_1 == 3 || num_1 == 5 || num_1 == 7) &&
+			(num_2 == 2 || num_2 == 3 || num_2 == 5 || num_2 == 7))
+		{
+
+		}
+		else
+		{
+
+		}
+		*/
+
+		// // // // // 
+		/*7. Ədədin üstünü hesablayan proqram yazın(istifadəçi iki ədəd daxil
+			edəcək əsas və üst məs. 2 və 3 cavab 8 alınmalıdır)*/
+
+			// int num, quvvet, hasil = 1;
+			// cout << "Ededi ve quvvetini daxil edin: ";
+			// cin >> num >> quvvet;
+
+			// while (quvvet > 0)
+			// {
+			// 	hasil = hasil * num;
+			// 	quvvet--;
+			// }
+
+			// cout << hasil << endl;
+
+
+
+			//8. İstifadəçi istənilən sayda rəqəmli ədəd daxil edir, onun rəqəmlərinin
+			//sayını və onların cəmini hesablayan proqram yazın.
+
+	// int num, cem = 0, say = 0, sonReqem;
+
+	// cout << "Eded daxil edin: ";
+	// cin >> num; // 0
+
+	// while (num > 0)
+	// {
+	// 	sonReqem = num % 10; // 1
+	// 	cem += sonReqem; // 15
+	// 	say++; // 5
+	// 	num /= 10;
+	// }
+	// cout << "Say: " << say << endl;
+	// cout << "Cem: " << cem << endl;
+
+
+
+	//13. İstifadəçi ədəd daxil edir, bu ədədin rəqəmlərinin artan ardıcıllıqla
+	//olub olmamasını yoxlayan proqram yazın. (1212 artan ardıcıllıq,
+	//	122044 artan ardıcıllıq deyil)
+
+	//int num, sonReqem, sonReqem_2;
+
+	//cout << "eded daxil edin: ";
+	//cin >> num; // 12356
+	//bool isCheck = true;
+
+	//while (num > 0)
+	//{
+	//	sonReqem = num % 10; // 1
+	//	num /= 10;
+	//	sonReqem_2 = num % 10; // 4
+
+	//	if (sonReqem < sonReqem_2)
+	//	{
+	//		isCheck = false;
+	//		break;
+	//	}
+	//}
+
+	//if (isCheck == true)
+	//{
+	//	cout << "artan" << endl;
+	//}
+	//else
+	//{
+	//	cout << "Azan" << endl;
+	//}
+
+
+
+	//14. “Ədədi tap” oyununu yazın.İstifadəçi ağlında bir rəqəm tutacaq, və
+	//yazdığınız proqram həmin ədədi bir neçə dəfə təxmin edərək
+	//tapmalıdır.
+
+	// int num, randNum, min = 1, max = 5;
+	// cout << "Aglinizdaki ededi daxil edin: (1-50) ";
+	// cin >> num;
+	// 
+	// int count = 5;
+	// 
+	// srand(time(NULL));
+	// while (count)
+	// {
+	// 	count--;
+	// 	randNum = min + rand() % (max - min);
+	// 	if (randNum == num)
+	// 	{
+	// 		cout << "Yehuuuuuuuuuuuuuuuuuuu" << endl;
+	// 		break;
+	// 	}
+	// }
+	// cout << 5 - count << endl;
+	// if (count == 0)
+	// 	cout << "Tapa bilmedi" << endl;
+
+}

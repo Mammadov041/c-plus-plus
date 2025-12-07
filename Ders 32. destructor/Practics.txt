@@ -1,0 +1,159 @@
+#include <iostream>
+using namespace std;
+
+
+
+struct Student
+{
+	char* name;
+	char* surname;
+	int age;
+
+	int* marks = nullptr;
+	int count=0;
+
+	Student(char * name, char*surname, int age)
+	{
+		this->name = name;
+		this->surname = surname;
+		this->age = age;
+	}
+
+	void printTelebe()
+	{
+		cout << "Name: " << this->name << endl;
+		cout << "Surname: " << this->surname << endl;
+		cout << "Age: " << this->age<< endl;
+
+		cout << "Marks \" ";
+		for (size_t i = 0; i < this->count; i++)
+		{
+			cout << this->marks[i] << " ";
+		}
+		cout << " \"" << endl;
+	}
+
+
+	~Student()
+	{
+		if (name != nullptr)
+			delete[] name;
+
+		if (surname != nullptr)
+			delete[] surname;
+		if (marks != nullptr)
+			delete[] marks;
+	}
+
+};
+
+struct Teacher
+{
+	char* name;
+	char* surname;
+	int age;
+
+	float salary;
+	Teacher(char* name, char* surname, int age, float salary)
+	{
+		this->name = name;
+		this->surname = surname;
+		this->age = age;
+		this->salary = salary;
+	}
+
+	void printTeacher()
+	{
+		cout << "Name: " << this->name << endl;
+		cout << "Surname: " << this->surname << endl;
+		cout << "Age: " << this->age << endl;
+
+		cout << "Salary: " << this->salary << endl;
+	}
+
+
+	void addMark(char * name, Student*students, int countStudent, int mark)
+	{
+
+		bool isCheck = false;
+		int findIndex;
+
+		for (size_t i = 0; i < countStudent; i++)
+		{
+			if (strcmp(students[i].name, name) == 0)
+			{
+				isCheck = true;
+				findIndex = i;
+				break;
+			}
+		}
+
+		if (isCheck)
+		{
+			int* newMarks = new int[students[findIndex].count + 1];
+
+			for (size_t i = 0; i < students[findIndex].count; i++)
+			{
+				newMarks[i] = students[findIndex].marks[i];
+			}
+
+			newMarks[students[findIndex].count] = mark;
+			students[findIndex].count++;
+
+			if(students[findIndex].marks != nullptr)
+				delete[] students[findIndex].marks;
+
+			students[findIndex].marks = newMarks;
+		}
+		else
+		{
+			cout << "Telebe tapilmadi" << endl;
+		}
+
+
+
+	}
+	~Teacher()
+	{
+		if (name != nullptr)
+			delete[] name;
+
+		if (surname != nullptr)
+			delete[] surname;
+		
+	}
+};
+
+
+int main() 
+{
+
+	Teacher* tc = new Teacher(new char[] {"Cavid"}, new char[] {"Atamoglanov"}, 25, 63000);
+
+
+	Student* students = new Student[5]
+	{
+		Student(new char[] {"Ilham"}, new char[] {"Ilhamli"}, 11),
+		Student(new char[] {"Haci"}, new char[] {"Ilhamli"}, 11),
+		Student(new char[] {"huseyn"}, new char[] {"Ilhamli"}, 11),
+		Student(new char[] {"Eli"}, new char[] {"Ilhamli"}, 11),
+		Student(new char[] {"Veli"}, new char[] {"Ilhamli"}, 11),
+	
+	};
+
+	tc->addMark(new char[] {"Haci"}, students, 5, 10);
+	tc->addMark(new char[] {"Haci"}, students, 5, 10);
+	tc->addMark(new char[] {"Haci"}, students, 5, 10);
+	tc->addMark(new char[] {"Haci"}, students, 5, 10);
+	tc->addMark(new char[] {"Haci"}, students, 5, 10);
+	tc->addMark(new char[] {"Haci"}, students, 5, 10);
+
+	for (size_t i = 0; i < 5; i++)
+	{
+		students[i].printTelebe();
+		cout << endl << "---------------------------------" << endl;
+	}
+	
+
+	
+}

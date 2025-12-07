@@ -1,0 +1,4 @@
+global local deishenler
+scope anlayisi
+function prototype
+static keywordu  (static deishenler)

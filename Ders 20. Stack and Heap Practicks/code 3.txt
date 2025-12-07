@@ -1,0 +1,153 @@
+#include <iostream>
+#include <iomanip>
+
+using namespace std;
+
+
+
+
+void fillArray(int* arr, int size)
+{
+	for (size_t i = 0; i < size; i++)
+		arr[i] = rand() % 13;
+}
+
+
+void printArray(int* arr, int size)
+{
+	for (size_t i = 0; i < size; i++)
+		cout << setw(5) << arr[i];
+	cout << endl;
+}
+
+
+
+/*
+int* combineTwoBlock(int* arr1, int n1, int* arr2, int n2, int* n3)
+{
+	*n3 = n1 + n2;
+	int* combineArr = new int[(*n3)];
+
+	for (size_t i = 0; i < n1; i++)
+		combineArr[i] = arr1[i];
+
+	for (size_t i = 0; i < n2; i++)
+		combineArr[i + n1] = arr2[i];
+
+
+	return combineArr;
+}
+
+
+int main()
+{
+	srand(time(nullptr));
+	cout << left;
+
+	int n1 = 5, n2 = 8;
+	int* arr1 = new int[n1];
+	int* arr2 = new int[n2];
+
+	fillArray(arr1, n1);
+	fillArray(arr2, n2);
+
+	printArray(arr1, n1);
+	printArray(arr2, n2);
+
+	int n3 = 0;
+	int* arr3 = combineTwoBlock(arr1, n1, arr2, n2, &n3);
+
+	printArray(arr3, n3);
+
+	delete[] arr1, arr2, arr3;
+	arr1 = arr2 = arr3 = nullptr;
+
+	system("pause");
+}
+*/
+
+
+
+
+
+
+
+int* deleteBlockFromArray(int* arr1, int* n1, int* arr2, int n2)
+{
+	int* temp = new int[n2];
+	int size = 0;
+	bool check;
+
+	for (size_t i = 0; i < n2; i++) {
+		for (size_t j = 0; j < *n1; j++)
+		{
+			if (arr2[i] == arr1[j]) {
+				check = true;
+
+				for (size_t k = 0; k < size; k++)
+				{
+					if (temp[k] == j) {
+						check = false;
+						break;
+					}
+				}
+
+				if (check) {
+					temp[size++] = j;
+					break;
+				}
+			}
+		}
+	}
+
+
+	int newSize = *n1 - size;
+	int* newArr = new int[newSize];
+	int index = 0;
+
+
+	for (size_t i = 0; i < *n1; i++)
+	{
+		check = true;
+		for (size_t j = 0; j < size; j++){
+			if (i == temp[j]) {
+				check = false;
+				break;
+			}
+		}
+		if (check)
+			newArr[index++] = arr1[i];
+	}
+
+
+	delete[] temp, arr1;
+	*n1 = newSize;
+	return newArr;
+}
+
+
+
+int main()
+{
+	srand(time(nullptr));
+	cout << left;
+
+	int n1 = 15, n2 = 5;
+	int* arr1 = new int[n1];
+	int* arr2 = new int[n2];
+
+	fillArray(arr1, n1);
+	fillArray(arr2, n2);
+
+	printArray(arr1, n1);
+	printArray(arr2, n2);
+
+	arr1 = deleteBlockFromArray(arr1, &n1, arr2, n2);
+
+	printArray(arr1, n1);
+
+	delete[] arr1, arr2;
+	arr1 = arr2 = nullptr;
+
+	system("pause");
+}

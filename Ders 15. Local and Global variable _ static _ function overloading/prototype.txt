@@ -1,0 +1,35 @@
+#include<iostream>
+
+using namespace std;
+
+// function prototype
+
+double sum(int num_1, double num_2);
+double sum(int num_1, char num_2);
+bool sum(int num_1, int num_2);
+
+
+
+void main()
+{
+	cout << sum(10, '1') << " ";
+}
+
+
+double sum(int num_1, double num_2)
+{
+	cout << "Double" << endl;
+	return num_1 + num_2;
+}
+
+double sum(int num_1, char num_2)
+{
+	cout << "char" << endl;
+	return num_1 + num_2;
+}
+
+bool sum(int num_1, int num_2)
+{
+	cout << "char" << endl;
+	return num_1 + num_2;
+}

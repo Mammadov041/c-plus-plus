@@ -1,0 +1,93 @@
+#include<iostream>
+#include<conio.h>
+using namespace std;
+#include"myFunctions.h"
+
+
+int findElement(int arr[], int size, int element)
+{
+	int findIndex = -1;
+	for (size_t i = 0; i < size; i++)
+	{
+		if (arr[i] == element)
+		{
+			findIndex = i;
+			break;
+		}
+	}
+
+	return findIndex;
+}
+
+int findElement(double arr[], int size, double element)
+{
+	int findIndex = -1;
+	for (size_t i = 0; i < size; i++)
+	{
+		if (arr[i] == element)
+		{
+			findIndex = i;
+			break;
+		}
+	}
+
+	return findIndex;
+}
+
+
+void arrayShift(int* arr, const int size, int surusme)
+{
+	int dovur = size - surusme;
+	int temp;
+	for (size_t i = 0; i < surusme; i++)
+	{
+		for (size_t j = dovur; j > i; j--)
+		{
+			temp = arr[j];
+			arr[j] = arr[j - 1];
+			arr[j - 1] = temp;
+		}
+		dovur++;
+	}
+}
+
+int main()
+{
+	//	/*
+	//	5. Massivdəki elementi axtaran funksiya yazın.( Funksiyaya massiv,
+	//ölçüsü və axtarılan rəqəm göndərilir.) Funksiya tapılan elementin
+	//indexini qaytarır. (int, double, float, char)
+	//	*/
+	//
+		//const int size = 10;
+		//int arr[size]{1,2,3,4,5,6,7,8,9,10};
+	//
+	//	int a = findElement(arr, size, 115);
+	//	cout << a << endl;
+
+
+	//	/*
+
+	//	8. Massivin funksiyaya ötürülən rəqəm qədər sağa dövrü sürüşməsini
+	//yerinə yetirən funksiya yazın. (Funksiyaya massiv, ölçüsü, və
+	//sürüşmə indeksi göndərilir) Məsələn massiv : 4,5,3,1,2 rəqəmləri ilə
+	//dolurudur , sürüşmə indexi 2dirsə, cavab : 4,5,1,2,3
+	//	*/
+
+	//const int size = 5;
+	//int arr[size]{ 1,2,3,4,5 };
+
+	//arrayShift(arr, size, 2);
+
+
+	//for (size_t i = 0; i < size; i++)
+	//{
+	//	cout << arr[i] << " ";
+	//}
+	//cout << endl;
+	///////////////////////////////////////////////////////////////////////
+
+
+
+
+}

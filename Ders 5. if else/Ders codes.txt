@@ -1,0 +1,365 @@
+#include<iostream>
+
+using namespace std;
+
+#define elif else if
+
+int main()
+{
+	/*
+	1. İstifadəçi bir filmin gigabayt ilə ölçüsünü və
+	internetin bit\saniyə ilə sürətini daxil edir. Filmin hansı
+	zaman ərzində yüklənəcəyini hesablayan program yazın.
+	( saat, dəqiqə,saniyə)
+	*/
+
+	//double videoSize, suret;
+
+	//cout << "Videonun gb  ile olcusunu daxil edin: ";
+	//cin >> videoSize;
+	//cout << "Internet suretini bit/saniye ile daxil edin: "; // 10256
+	//cin >> suret;
+
+	//suret = (suret / 8) / 1024; // kb
+	//videoSize = videoSize * 1024 * 1024; //kb
+
+	//double totalTime = videoSize / suret; // 123564879
+
+	//int saat = totalTime / 3600;
+	//totalTime -= (saat * 3600);
+	//
+	//int deq = totalTime / 60;
+	//totalTime -= (deq * 60);
+	//
+	//
+	//cout << saat << ":" << deq << ":" << totalTime << endl;
+
+
+
+
+
+
+
+
+
+	///*
+
+
+	//İstifadəçi ədəd daxil edir. 
+	//Həmin ədədin ASCİİ cədvəlindəki xarakterini ekrana çıxarın.
+	//*/
+	//
+	//int num;
+	//cout << "Reqem daxil edin: ";
+	//cin >> num;
+	//cout << char(num) << endl;
+
+
+
+
+	/*
+
+
+	İstifadəçi kütləni tonla daxil edir (Kəsr ədəd). Ekrana ton,kiloqram,qram halında çıxarın.
+	(Məsələn 126.456789 Ton, Ekrana 126 Ton, 456 kq, 789 q çıxmalıdır)
+	*/
+
+	//double kutle;
+	//cout << "Kutleni daxil edin: ";
+	//cin >> kutle; // 126.456789
+
+	//int ton = kutle; // 126
+	//kutle = (kutle - ton) * 1000; // 456.789
+	//int kq = kutle; // 456
+	//kutle = (kutle - kq) * 1000; //789
+	//
+
+	//cout << "Ton: " << ton << endl 
+	//	<< "Kq: " << kq << endl 
+	//	<< "Qr: " << kutle << endl;
+
+
+
+
+
+
+	/*
+
+	İstifadəçi telefon danışığının başlanğıc (saat, dəqiqə, saniyə )
+	və son (saat, dəqiqə, saniyə)
+	zamanını daxil edir.
+	Danışığın dəqiqəsi 20 qəpik olarsa, ümumi qiyməti ekrana çıxarın.
+	*/
+
+	/*
+	int bSaat, bDeq, bSan, sSaat, sDeq, sSan;
+	cout << "Baslanqic Saat deqiqe ve saniyeni ardicil daxil edin: ";
+	cin >> bSaat >> bDeq >> bSan;
+
+	cout << "Bitis Saat deqiqe ve saniyeni ardicil daxil edin: ";
+	cin >> sSaat >> sDeq >> sSan;
+
+	int danishiqSaat, danishiqDeq, danishiqSan;
+	danishiqSaat = ((bSaat < sSaat) ? sSaat - bSaat - 1: bSaat - sSaat);
+	danishiqDeq = ((bDeq < sDeq) ? sDeq - bDeq : 60 - sDeq);
+	danishiqSan = ((bSan < sSan) ? sSan - bSan : bSan - sSan);
+
+
+	int totalDanishiqDeq = danishiqSaat * 60 + danishiqDeq + (danishiqSan / 60);
+	double totalTutar = totalDanishiqDeq * 0.2;
+	cout << totalTutar << endl;
+	*/
+
+
+
+	///*
+
+	//İstifadəçi iş gününün başlanğıcından keçən saniyə ilə zamanı daxil edir. (Məsələn 9:00da
+	//başlayıbsa və saat 10dursa, 3600 saniyə keçib) . Yazdığınız program, işçinin iş gününün sonuna
+	//kimi neçə TAM SAAT işləyəcəyini çıxarmalıdır. İş günü 8 saatdır. ( Tam saat – 4 saat 50 dəq
+	//qalıbsa , tam saat 4 saatdır)
+	//*/
+
+	//double second;
+	//cout << "Saniye daxil edin: ";
+	//cin >> second;
+
+	//double gunSaniye= 8 * 60 * 60;
+	//gunSaniye = gunSaniye - second;
+
+	//int saat = gunSaniye / 3600;
+	//gunSaniye -= (saat * 3600);
+
+	//int deq = gunSaniye / 60;
+	//gunSaniye -= (deq * 60);
+
+
+	//cout << saat << ":" << deq << ":" << gunSaniye << endl;
+
+
+
+	/*
+		• İstifadəçi menecerin aylıq satışlarının cəmini AZN ilə daxil edir.
+		Menecerin aylıq maaşı 100$ + 5% satışlardan gələn gəlirdən ibarətdir.
+		Menecerin maaşını hesablayan program yazın.
+	*/
+
+	//double totalSell;
+	//cout << "Totali daxil edin: ";
+	//cin >> totalSell;
+
+	//double totalMaas = (100 * 1.7) + (totalSell * 0.05);
+	//cout << totalMaas << endl;
+	// ---------------------------------------------------------------------------------------
+	// ---------------------------------------------------------------------------------------
+	// ---------------------------------------------------------------------------------------
+	// ---------------------------------------------------------------------------------------
+	// NEW LESSOn (IF, ELSE, ELSE IF)
+
+	/*if (6 > 5)
+	{
+		cout << "Salam" << endl;
+		cout << "Salam" << endl;
+		cout << "Salam" << endl;
+		cout << "Salam" << endl;
+		cout << "Salam" << endl;
+	}
+	else
+	{
+		cout << "Sagol" << endl;
+		cout << "Sagol" << endl;
+		cout << "Sagol" << endl;
+		cout << "Sagol" << endl;
+		cout << "Sagol" << endl;
+		cout << "Sagol" << endl;
+	}
+		cout << "End of If" << endl;*/
+
+
+		//	// Example
+		//int num;
+		//cout << "Ededdaxil edin: ";
+		//cin >> num;
+
+		//if (num % 2 == 0)
+		//{
+		//	if (num == 0)
+		//	{
+		//		cout << "Daxil edilen eded 0-dir" << endl;
+		//	}
+		//	else {
+		//		cout << "Daxil edilen eded cutdur" << endl;
+		//	}
+
+		//}
+		//else
+		//{
+		//	cout << "Daxil edilen eded tekdir" << endl;
+		//}
+
+		// tek setirlik if
+		// // if, else, else if, while, for  ve s.  istenilen birinde sadece bir setir kod olarsa scop olmadanda yazila biler
+		/*
+		int num;
+		cout << "Ededdaxil edin: ";
+		cin >> num;
+
+		if (num % 2 == 0)
+			cout << "Daxil edilen eded cutdur" << endl;
+		else
+			cout << "Daxil edilen eded tekdir" << endl;
+		*/
+		// -----------------------------------------------------------------------------------
+		// -----------------------------------------------------------------------------------
+		// -----------------------------------------------------------------------------------
+
+	//// else if
+
+	//int num;
+	//cout << "Ededdaxil edin: ";
+	//cin >> num;
+
+	//if (num > 0)
+	//{ 
+	//	cout << "eded musbetdir" << endl;
+	//}
+	//else if (num < 0)
+	//{
+	//	cout << "Eded menfidir" << endl;
+	//}
+	//else
+	//{
+	//	cout << "eded 0-dir" << endl;
+	//}
+
+
+// --------------------------------------------------------------------
+// --------------------------------------------------------------------
+		// TASK 1
+		// Istifadeci gun daxil edir heftenin 
+		// hansi gunu olduqunu ekrana cixarin
+
+
+
+		// TASK 2
+		// istifadeci yashini ve gender  daxil edir ona pensiya dushub dushmediyini deyin
+		// kisiler 65+   Qadinlar 63+
+
+// --------------------------------------------------------------------
+// --------------------------------------------------------------------
+
+// NEW LESSON  (switch)
+
+	/*
+	int num_1, num_2;
+	char op;
+	cout << "Operator secin (+,-,*,/): ";
+	cin >> op;
+	cout << "Num 1 ve Num 2 ni ardicil daxil edin: ";
+	cin >> num_1 >> num_2;
+
+	switch (op)
+	{
+	case '+':
+		cout << num_1 << " + " << num_2 << " = " << num_1 + num_2 << endl;
+		break;
+	case '-':
+		cout << num_1 << " - " << num_2 << " = " << num_1 - num_2 << endl;
+		break;
+	case '*':
+		cout << num_1 << " * " << num_2 << " = " << num_1 * num_2 << endl;
+		break;
+	case '/':
+		cout << num_1 << " / " << num_2 << " = " << num_1 / num_2 << endl;
+		break;
+	default:
+		cout << "Operator is not a correct" << endl;
+		break;
+	}
+	*/
+
+
+
+	//// pensiya
+	//int age;
+	//char gender;
+	//cout << "Enter your age: ";
+	//cin >> age;
+	//cout << "Enter your gender: ";
+	//cin >> gender;
+
+
+
+	//switch (gender)
+	//{
+	//case 'k':
+	//	if (age >= 65)
+	//		cout << "Bey siz " << age - 65 << " ildirki pensiya alirsiniz" << endl;
+	//	else
+	//		cout << "Bey siz " << 65 - age << " il sonra pensiya alacaqsiniz" << endl;
+	//	break;
+
+	//case 'q':
+	//	if (age >= 63)
+	//		cout << "Xanim siz " << age - 63 << " ildirki pensiya alirsiniz" << endl;
+	//	else
+	//		cout << "Xanim siz " << 63 - age << " il sonra pensiya alacaqsiniz" << endl;
+	//	break;
+	//default:
+	//	cout << "gender is not a correct" << endl;
+	//	break;
+	//}
+
+
+// TASK 1
+// Istifadeci gun daxil edir heftenin 
+// hansi gunu olduqunu ekrana cixarin
+
+//2. Tramvay və ya traleybus biletinin nömrəsi daxil edilir(6 rəqəmli), onun Xoşbəxt rəqəm
+//olub olmadığını yoxlayın.Xoşbəxt rəqəm - Soldaı 3 rəqəmin cəmi sağdakı 3 rəqəmin
+//cəminə bərabərdir.
+
+
+//3. Ekrana oyun menyusu çıxır, 3 seçimli(Yeni oyun, Oyunu davam etmək, Çıxış).Program
+//istifadəçinin seçimini ekrana çıxarır.
+
+//4. İstifadəçi yaşını və cinsini daxil edir, onun təqaüd yaşının olub olmadığını tapan program
+//yazın.
+
+//5. İl daxil edilir onun uzun il olub olmamasını yoxlayın. (Uzun il, 400ə bölünür və ya 4ə
+//bölünüb 100 - ə bölünmür)
+
+//7. İdeal çəki hesablayan program yazın.İstifadəçi boy və çəkini daxil edir, neçə kq almalı
+//və ya atmalı olduğunu program istifadəçiyə deyir. (ideal çəki = boy - 110)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+

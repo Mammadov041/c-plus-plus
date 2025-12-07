@@ -1,0 +1,8 @@
+Arasdirin function
+
+butun function lari
+
+return type nedir
+return nedir
+parametr nedir
+default parametr nedir

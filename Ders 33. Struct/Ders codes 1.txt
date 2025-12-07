@@ -1,0 +1,97 @@
+#include <iostream>
+#include <cassert>
+#include <cmath>
+using namespace std;
+
+
+//// En Boyuye gore hesablanir
+//
+//struct Vusal
+//{
+//	int* b;
+//	char* d;
+//	int a;
+//	int q;
+//
+//};
+// -------------------------------------------------
+// OOP  => Ozunde 4 esas prinsipi birleshdire object yonumlu paradiqmadir
+// 
+// 1. Inheritence   (toreme) (public, private, protected)
+// 2. Encapsulation
+// 3. Polymorphism
+// 4. Abstraction
+
+
+// 1. Inheritence  (bir struct - in diger classdan toreyerek onun funksiyanalliqlarini dashimasi)
+
+struct Person
+{
+	char* name;
+	char* surname;
+	int age;
+
+	Person()
+	{
+		cout << "Person Default constructor" << endl;
+	}
+	Person(int age)
+	{
+		cout << "Person param age constructor" << endl;
+	}
+	Person(char* name, char* surname, int age)
+	{
+		this->name = name;
+		this->surname = surname;
+		this->age = age;
+		cout << "Person param name constructor" << endl;
+	}
+
+	void print()
+	{
+		cout << "Salam" << endl;
+	}
+};
+
+// Default olaraq Person classinin default constructoru ishe dushur
+struct Student : public Person
+{
+	int* marks;
+	int countMark = 0;
+
+	Student()
+	{
+		cout << "Student default Constructor" << endl;
+	}
+
+
+	Student(char* name, char* surname, int age) : Person(name, surname, age)
+	{
+
+	}
+
+};
+
+
+struct Teacher : public Person
+{
+	float salary;
+	Teacher(char* name, char* surname, int age, float salary) : Person(name, surname, age)
+	{
+		this->salary = salary;
+	}
+
+};
+
+
+
+int main()
+{
+
+	Student st(new char[] {"wfefw"});
+
+
+	// ::  => scope resulation (structin objectini yaradmadan onun static fieldlerine catmaq ucundur.)
+
+}
+

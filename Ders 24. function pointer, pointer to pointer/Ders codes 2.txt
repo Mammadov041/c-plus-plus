@@ -1,0 +1,61 @@
+#include <iostream>
+using namespace std;
+
+
+
+int main()
+{
+	// const int* ptr = new int(15); // deyerin sabit olmasi
+	// int* const ptr = new int(15); // address sabit olmasi
+	// const int* const ptr = new int(15); // address ve deyer ikisininde sabit olmasi
+	// 
+
+
+
+	//// Pointer to Pointer
+	//// stack-de
+	//int num = 10;
+	//int* ptr = &num;
+	//int** ptr_2 = &ptr;
+	//int*** ptr_3 = &ptr_2;
+
+	//cout << ***ptr_3 << endl;
+
+	// heap
+
+
+	// int ** num = new int*(new int(10));
+	// int *** num_2 = new int**(new int*(new int(10)));
+	// int **** num_3 = new int***(new int**(new int*(new int(10))));
+
+	// 1d array
+	int* numbers = new int[10] {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
+
+	// 2d  array
+	// // //
+	int** arr = new int* [5] {
+		new int[3] {1, 2, 3},
+			new int[3] {4, 5, 6},
+			new int[3] {7, 8, 9},
+			new int[3] {10, 11, 12},
+			new int[3] {13, 14, 15},
+	};
+
+
+	// print
+	for (size_t i = 0; i < 5; i++)
+	{
+		for (size_t j = 0; j < 3; j++)
+		{
+			cout << arr[i][j] << " ";
+		}
+		cout << endl;
+	}
+
+	// delete proces
+	for (size_t i = 0; i < 5; i++)
+		delete[] arr[i];
+	delete[] arr;
+	arr = nullptr;
+
+}

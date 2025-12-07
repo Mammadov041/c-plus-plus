@@ -1,0 +1,56 @@
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+// Recursion error
+//void ali()
+//{
+//	int a = 10;
+//	cout << "Ali" << endl;
+//	ali();
+//}
+
+
+//int global = 3;
+//void ali()
+//{
+//	global--;
+//	int a = 10;
+//	cout << "Ali" << global << endl;
+//	if (global == 0) return;
+//	ali();
+//}
+
+
+//void print(int number)
+//{
+//	if (number == 0) return;
+//
+//	cout << "data is : " << number << endl;
+//	print(--number);
+//}
+
+//void print(int number)
+//{
+//	if (number > 0) {
+//		cout << "data is : " << number << endl;
+//		print(--number);
+//	}
+//}
+
+
+int sum(int number)
+{
+	if (number == 0) return 0;
+
+	return number + sum(number - 1);
+}
+
+int main() {
+
+	// Recursion => funksiyanin oz ozunu cagirmasidir
+
+	cout << sum(5) << endl;
+
+
+}

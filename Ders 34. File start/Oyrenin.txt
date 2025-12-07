@@ -1,0 +1,7 @@
+Files
+Oxumaqi
+yazmaqi
+modlari
+
+
+binary  formatda yazmaq ve oxumaq

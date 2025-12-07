@@ -1,0 +1,68 @@
+#include <iostream>
+#include <conio.h>
+using namespace std;
+
+
+
+
+int main() {
+
+	//int temp;
+	///*cin >> temp;*/
+
+	////temp = _getch();
+
+
+	////cout <<"Data: " << temp << endl;;
+	////////////////////////////////////////////////////////////
+	//char password[8];
+
+	//for (size_t i = 0; i < 8; i++)
+	//{
+	//	password[i] = _getch();
+	//	cout << "*";
+	//}
+
+	//cout << endl;
+	//cout << endl;
+
+	//for (size_t i = 0; i < 8; i++)
+	//{
+	//	cout << password[i];
+	//}
+
+	//cout << endl;
+	///////////////////////////////////////////////////////
+	//int temp;
+
+	//while (true)
+	//{
+	//	temp = _getch();
+	//	if (temp == 224)
+	//	{
+	//		temp = _getch();
+	//		if (temp == 77)
+	//		{
+	//			cout << "right" << endl;
+	//		}
+	//		else if (temp == 75)
+	//		{
+	//			cout << "Left" << endl;
+	//		}
+	//		else if (temp == 80)
+	//		{
+	//			cout << "Down" << endl;
+	//		}
+	//		else if (temp == 72)
+	//		{
+	//			cout << "Up" << endl;
+	//		}
+
+	//	}
+
+	//}
+
+
+	 _putch(15);  //  verilmish reqemin asscci  qarsiliqini verir
+
+}

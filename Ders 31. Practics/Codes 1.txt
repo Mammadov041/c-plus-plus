@@ -1,0 +1,121 @@
+#include <iostream>
+#include <Windows.h>
+#include <conio.h>
+using namespace std;
+
+
+HANDLE console = GetStdHandle(STD_OUTPUT_HANDLE);
+
+
+
+void menu_print(char** arr, int a)
+{
+	for (size_t i = 0; i < 5; i++)
+	{
+			if (i == a)
+				SetConsoleTextAttribute(console, 10);
+			else
+				SetConsoleTextAttribute(console, 7);
+
+			cout << arr[i] << endl;
+	}
+}
+
+
+
+int main()
+{
+	char** mymenu = new char* [5];
+
+	mymenu[0] = new char[] {"  1.Func1"};
+	mymenu[1] = new char[] {"  2.Func2"};
+	mymenu[2] = new char[] {"  3.Func3"};
+	mymenu[3] = new char[] {"  4.Func4"};
+	mymenu[4] = new char[] {"  5.Exit "};
+
+	int input;
+	int a = 0, b = 0;
+	while (true)
+	{
+		system("cls");
+
+		mymenu[a][b] = '>';
+	
+
+		menu_print(mymenu, a);
+		input = _getch();
+		if (input == 224)
+		{
+			input = _getch();
+			//Up
+			if (int(input) == 72)
+			{
+				if (a == 0)
+				{
+					mymenu[a][b] = ' ';
+					a = 4;
+				}
+				else
+				{
+					a--;
+					mymenu[a + 1][b] = ' ';
+				}
+
+			}
+			//down
+			else if (int(input) == 80)
+			{
+				
+				if (a == 4)
+				{
+					mymenu[a][b] = ' ';
+					a = 0;
+				}
+				else
+				{
+					a++;
+					mymenu[a - 1][b] = ' ';
+				}
+			}
+
+			if (a == -1 && int(input) == 72)
+			{
+				a = 0;
+				mymenu[a][b] = ' ';
+				a = 4;
+			}
+			if (a == 5 && int(input) == 80)
+			{
+				a = 4;
+				mymenu[a][b] = ' ';
+				a = 0;
+			}
+		}
+		else if (input == 87)
+		{
+			if (a == 0)
+			{
+				mymenu[a][b] = ' ';
+				a = 4;
+			}
+			else
+			{
+				a--;
+				mymenu[a + 1][b] = ' ';
+			}
+		}
+		else if (input == 83)
+		{
+			if (a == 4)
+			{
+				mymenu[a][b] = ' ';
+				a = 0;
+			}
+			else
+			{
+				a++;
+				mymenu[a - 1][b] = ' ';
+			}
+		}
+	}
+}

@@ -1,0 +1,29 @@
+#include<iostream>
+using namespace std;
+
+#include"prototype.h"
+#include"myFunctions.h"
+
+	/*
+		Funksiyada global deishen yaratmaqa icaze verir. lakin ancaq funksiya daxilinde istifade edilir
+		Ram uzerinden silinmirki  scop yeniden cagrildiqda islesin
+		static deishen scopdan colde islene bilmez
+	*/
+void foo()
+{
+	static int count = 0;
+	cout << count << endl;
+	count++;
+}
+void main()
+{
+	
+	foo();
+	foo();
+	foo();
+	foo();
+	foo();
+	foo();
+	foo();
+}
+

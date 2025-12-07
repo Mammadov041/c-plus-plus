@@ -1,0 +1,53 @@
+#include<iostream>
+using namespace std;
+
+int main()
+{
+	// bubble sort
+
+	int arr[]{ 164,12,-55,98,-15,27,30 };
+	const int len = sizeof arr / sizeof arr[0];
+
+	cout << "UnSort bubble array " << endl;
+	for (size_t i = 0; i < len; i++)
+		cout << arr[i] << " ";
+	cout << endl;
+	cout << endl;
+	cout << endl;
+
+	// sort hissesi
+	// 12,30,28,64,95,96,98
+	int temp;
+	int count = 0;
+	bool isCheck;
+	for (size_t i = 0; i < len - 1; i++)
+	{
+		isCheck = true;
+		for (size_t j = 0; j < len - i - 1; j++)
+		{
+			count++;
+			if (arr[j] > arr[j + 1])
+			{
+				temp = arr[j];
+				arr[j] = arr[j + 1];
+				arr[j + 1] = temp;
+				isCheck = false;
+			}
+		}
+		if (isCheck == true)
+		{
+			break;
+		}
+	}
+
+	cout << endl;
+	cout << "Sort bubble array " << endl;
+	for (size_t i = 0; i < len; i++)
+		cout << arr[i] << " ";
+	cout << endl;
+	cout << endl;
+	cout << count << endl;
+	cout << endl;
+
+
+}

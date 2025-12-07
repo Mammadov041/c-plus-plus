@@ -1,0 +1,84 @@
+#include<iostream>
+
+using namespace std;
+//
+//void foo(int& number)
+//{
+//	number = 1000;
+//}
+
+
+void append(int*& oldArray, int& size, int newElement)
+{
+	int* newArray = new int[size + 1];
+	for (size_t i = 0; i < size; i++)
+	{
+		newArray[i] = oldArray[i];
+	}
+	newArray[size] = newElement;
+	size++;
+
+	delete[] oldArray;
+	oldArray = newArray;
+}
+
+
+
+
+
+
+
+
+void main()
+{
+	
+	////  Reference => deishene ikinci bir ad vermek (nikName)
+	////  Reference => ozunde literal (sabit deyer) ala bilmez
+	//int number = 10;
+	//int number_2 = 20;
+	//int& a = number;
+	//a = number_2; // asign  (number = 20)
+	//
+	//cout << a << endl;
+	//a++;
+	//cout << number << endl;
+
+
+	//// Exmaple
+	//int a = 10;
+
+	//foo(a);
+	//cout << a << endl;
+
+	//// -------------------------------------------------------
+	//// -------------------------------------------------------
+	//int size = 10;
+	//int* arr = new int[size]{1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
+	//append(arr, size, 119);
+
+
+	//for (size_t i = 0; i < size; i++)
+	//{
+	//	cout << arr[i] << " ";
+	//}
+	//cout << endl;
+
+
+
+	//* TASK 2:
+	// int size = 0;
+	// int * arr = new int[size];
+	// 
+	// while (true)
+	// {
+	// 	   1) void print
+	// 	   2) void append(int*& arrPtr, size_t& n, int element);
+	// 	   3) bool insertByIndex(int*& arrPtr, size_t& n, size_t index, int element);
+	// 	   4) bool deleteByIndex(int*& arrPtr, size_t& n, size_t index);
+	// 	   5) bool pop(int*& arrPtr, size_t& n);
+	// 	   6) bool remove(int*& arrPtr, size_t& n, int element);
+	// 	   0) exit 
+	// }
+
+
+}

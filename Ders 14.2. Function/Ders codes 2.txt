@@ -1,0 +1,54 @@
+#include<iostream>
+using namespace std;
+
+
+void sayHi()
+{
+	cout << "Hakuna Matata Hellouuu" << endl;
+}
+
+
+int getNumber()
+{
+	cout << "Hakuna Matata Hellouuu" << endl;
+	double a = 10;
+	double b = 100;
+	double c = a + b;
+	return c;
+	// Qeyd: Return funksiyani qirir ve ishi dayandirib geri netice qaytarir
+}
+
+// default parametr => Soldan saga teref arasi kesilmez formada ardicil yazilmalidirlar
+float sum(int a, int b, char op='C', double d = 19.987)
+{
+	return a + b + d;
+}
+
+
+int main()
+{
+	// start function =>  Mueyyen isi icra eden kod bloku
+	// 1. Built -in function
+	// 2. User define function
+
+
+	// cout << sayHi << endl; // ram uzerindeki addressi gelecek
+	// sayHi(); // call function
+	// cout << sayHi(); // Void funksiyani cout daxilinde cagirmaq dogru deyil
+	//cout << getNumber() << endl;
+
+	// parametr
+
+	cout << sum(10, 15, 'c') << endl;
+
+
+	 
+
+
+}
+
+
+
+
+
+

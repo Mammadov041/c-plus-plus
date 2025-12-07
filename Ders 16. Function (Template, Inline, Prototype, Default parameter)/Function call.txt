@@ -1,0 +1,38 @@
+#include<iostream>
+using namespace std;
+
+//// by copy
+//void foo(int num)
+//{
+//	num = 19;
+//}
+
+
+//// by reference
+//void foo(int &num)
+//{
+//	num = 19;
+//}
+
+
+//// by Pointer
+//void foo(int* num)
+//{
+//	*num = 19;
+//}
+
+// by Pointer reference
+void foo(int*& num)
+{
+	*num = 19;
+}
+
+
+int main()
+{
+
+	int *a = new int(10);
+	foo(a);
+	cout << a << endl;
+
+}

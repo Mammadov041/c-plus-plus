@@ -1,0 +1,270 @@
+#include<iostream>
+#include <list>
+using namespace std;
+
+
+
+int main()
+{
+	srand(time(NULL));
+	/*
+	10. Maximum 4 rəqəmli ədəd daxil edilir. Ədədin neçə rəqəmdən ibarət olduğunu
+	hesablayan program yazın.
+
+	*/
+	//int num;
+	//cout << "eded  daxil edin: ";
+	//cin >> num; // 36
+	//if (num >= 1 && num < 10) cout << "Bir reqemlidir" << endl;
+	//else if (num >= 10 && num < 100) cout << "Iki reqemlidir" << endl;
+	//else if (num >= 100 && num < 1000) cout << "Uc reqemlidir" << endl;
+	//else if (num >= 1000 && num < 10000) cout << "Dord reqemlidir" << endl;
+
+	// -----------------------------------------------------------
+
+	// 13
+
+	//int year;
+	//cout << "Il daxil edin: ";
+	//cin >> year;
+	//float total;
+	//if (year > 2)
+	//{
+	//	total = 21 + (year - 2) * 4;
+	//}
+	//else
+	//{
+	//	total = year * 10.5;
+	//}
+
+	//cout << "It ili " << total << endl;
+
+	//1. Düz xəttin absis və ya ordinat oxuna paralel olub olmamasını yoxlayın.
+
+	//int x1, y1, x2, y2;
+	//cout << "Please enter x1, y1,x2,y2: ";
+	//cin >> x1 >> y1 >> x2 >> y2;
+
+	//if (y1 == y2 && x1 != x2) cout << "Absis oxuna paraler" << endl;
+	//else if (y1 != y2 && x1 == x2) cout << "Ordinat oxuna paraler" << endl;
+	//else if (y1 == y2 && x1 == x2) cout << "Nokte" << endl;
+	//else if (y1 != y2 && x1 != x2) cout << "Hecbir oxa paraler deyil" << endl;
+
+
+	// ----------------------------------------------------
+	// ----------------------------------------------------
+	/*
+	2. Endirimi hesablayan program yazırıq. İstifadəçi qiyməti və qramı daxil edir.
+100qr-3%, 200 qr - 5%, 300 və daha çox 7% endirim edilir.
+	*/
+	//float ceki, qiymet;
+
+	//cout << "Qiymeti daxil edin: ";
+	//cin >> qiymet;
+	//cout << "Ceki daxil edin: ";
+	//cin >> ceki;
+
+	//qiymet /= 1000;
+	//if (ceki < 100)
+	//{
+	//	cout << "Endirim faizi 0%" << endl;
+	//	cout << "Odenilecek mebleq: " << qiymet * ceki << endl;
+	//}
+	//else if (ceki >= 100 && ceki < 200)
+	//{
+	//	cout << "Endirim faizi 3%" << endl;
+	//	cout << "Odenilecek mebleq: " << (qiymet - qiymet*0.03) * ceki << endl;
+	//}
+	//else if (ceki >= 200 && ceki <300)
+	//{
+	//	cout << "Endirim faizi 5%" << endl;
+	//	cout << "Odenilecek mebleq: " << (qiymet - qiymet * 0.05) * ceki << endl;
+	//}
+	//else if (ceki > 300 )
+	//{
+	//	cout << "Endirim faizi 7%" << endl;
+	//	cout << "Odenilecek mebleq: " << (qiymet - qiymet * 0.07) * ceki << endl;
+	//}
+
+
+	////1. Istifadəçi ədəd daxil edir.Ekrana əgər ədəd cütdürsə Y, təkdirsə N çap olunsun.
+	//int num;
+	//cout << "Enter number: ";
+	//cin >> num; // 15
+
+	//bool isCheck = (num % 2 == 0); // cut => true,,,,,,, tek => false
+
+	//(isCheck && cout << "Y" << endl) || cout << "N" << endl;
+	// ---------------------------------------------------------------------
+	// ---------------------------------------------------------------------
+	// NEW LESSON
+	/*
+	ENUM =>
+	while
+	break continue
+	rand
+	*/
+
+
+	//// ENUM => user define data type
+	//// Constand integerler toplusudur default olaraq 0-dan baslayir
+	//// deishenler toplusu	
+	// enum fonts { bold, italic = 20, unerline };
+
+	//fonts a = bold;
+	//
+	//int c = italic;
+	//cout << fonts::italic << endl;
+	//
+	//switch (italic)
+	//{
+	//case bold:
+	//	break;
+	//case italic:
+	//	break;
+	//case unerline:
+	//	break;
+	//default:
+	//	break;
+	//}
+
+
+
+
+	/*
+	int bold = 1;
+	int italic = 2;
+	int underline = 3;
+	*/
+
+	// ------------------------------
+	//// color example
+	//enum colors { Black, Blue, Green, Auq, Red, Purple, Yellow, White, bgColor1 = 10, bgColor2 = 20 };
+
+	//int select;
+	//cout << "Color secin: ";
+	//cin >> select;
+
+	//colors selectColor = colors(select);
+
+	//switch (selectColor)
+	//{
+	//case Black:
+	//	system("color 0");
+	//	break;
+	//case Blue:
+	//	system("color 1");
+	//	break;
+	//case Green:
+	//	system("color 2");
+	//	break;
+	//case Auq:
+	//	system("color 3");
+	//	break;
+	//case Red:
+	//	system("color 4");
+	//	break;
+	//case Purple:
+	//	system("color 5");
+	//	break;
+	//case Yellow:
+	//	system("color 6");
+	//	break;
+	//case White:
+	//	system("color 7");
+	//	break;
+	//case bgColor1:
+	//	system("color 10");
+	//	break;
+	//case bgColor2:
+	//	system("color 20");
+	//	break;
+	//default:
+	//	system("color 0");
+	//	break;
+	//}
+
+
+
+//1. Ekrana bütün ASCİİ kod cədvəlini çıxaran program yazın.
+
+	/*int start = 0;
+	int end = 255;
+
+	while (start <= end)
+	{
+		cout << (char)start << endl;
+		start++;
+	}*/
+
+
+	// 3. Ekrana, 1 - 50 aralığındakı rəqəmlərdən ancaq cüt olanları çıxaran
+	// proqram yazın.
+   //--------------------------------------------------------------------
+
+//11. İstifadəçi tam ədəd daxil edir, bu ədədin sadə olub olmamasını
+//tapan proqram yazın.
+
+
+// TASK 2:
+// istifadeci ay daxil edir (necenci ay olduqunu) 
+// ekrana hemin ayda nece gun olduqu cixmalidir
+// Qeyd: enum months{}; istifade edin
+// oz data typenizi yaradin
+
+
+	//enum months { January = 1, February, March, April, May, June, July, August, September, October, November, December };
+	//int month_num;
+	//cout << "Ay daxil edin (1-12): ";
+	//cin >> month_num;
+	//switch (month_num) {
+	//case January:
+	//case March:
+	//case May:
+	//case July:
+	//case August:
+	//case October:
+	//case December:
+	//	cout << "Ay 31 gunden ibaretdir." << endl;
+	//	break;
+	//case April:
+	//case June:
+	//case September:
+	//case November:
+	//	cout << "Ay 30 gunden ibaretdir." << endl;
+	//	break;
+	//case February:
+	//	cout << "Ay 28 veya 29 gunden ibaretdir." << endl;
+	//	break;
+	//default:
+	//	cout << "Sehv ay daxil elediniz." << endl;
+	//	break;
+	//}
+
+// ------------------------------------------------------------------------------------------------------------------
+// ------------------------------------------------------------------------------------------------------------------
+// rand()
+
+
+
+//cout << rand() << endl;
+//cout << rand() << endl;
+//cout << rand() << endl;
+
+// 0 ile 10 araliqi random
+//int _rand =  rand() % 10;
+//cout << _rand << endl;
+//
+//
+//int min = -10;
+//int max = 100;
+//
+//int randdd = min + rand() % (max - min + 1 );
+//cout << randdd  << endl;
+
+
+//6. Ədədin faktorialını tapan proqram yazın. (Məsələn(!- faktorial
+//	işarəsidir), 5!= 1 * 2 * 3 * 4 * 5)
+
+
+}

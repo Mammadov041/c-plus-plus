@@ -1,0 +1,10 @@
+Ders de yazdiqiniz formada Student ve Teacer yaradin
+
+
+Teacher  Methodlari olsunki Telebeye qayb veya istirak edir qoysun
+Teacherin methodu olsun ki Telebeye qiymet verir
+
+Studentin methodu olsunki muellime xal verir ders kecmeyine gore
+
+
+QEYD: Diger field ve methodlari ozunuz fikirleshin

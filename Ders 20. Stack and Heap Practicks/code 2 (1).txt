@@ -1,0 +1,157 @@
+#include <iostream>
+#include <iomanip>
+
+using namespace std;
+
+
+
+
+void fillArray(int* arrAddr, int size) {
+	for (size_t i = 0; i < size; i++)
+		arrAddr[i] = rand() % 100;
+}
+
+
+void printArray(int* arrAddr, int size) {
+	for (size_t i = 0; i < size; i++)
+		cout << setw(5) << arrAddr[i];
+	cout << endl;
+}
+
+
+int* append(int* arrAddr, int* size, int element) {
+	int* tempArrAddr = new int[*size + 1];
+
+	for (size_t i = 0; i < *size; i++)
+		tempArrAddr[i] = arrAddr[i];
+
+	tempArrAddr[(*size)++] = element;
+
+	delete[] arrAddr;
+	return tempArrAddr;
+}
+
+
+int* pushFront(int* arrAddr, int* size, int element) {
+	int* tempArrAddr = new int[*size + 1];
+
+	for (size_t i = 0; i < *size; i++)
+		tempArrAddr[i + 1] = arrAddr[i];
+
+	tempArrAddr[0] = element;
+
+	(*size)++;
+	delete[] arrAddr;
+	return tempArrAddr;
+}
+
+
+int* insertByIndex(int* arrAddr, int* size, int index, int element) {
+	if (arrAddr == nullptr || size == nullptr) {
+		cout << "Address can not be null pointer\n";
+		return nullptr;
+	}
+
+	if (index < 0 || index > *size) {
+		cout << "Index out of range\n";
+		return nullptr;
+	}
+
+	int* tempArrAddr = new int[*size + 1];
+
+	for (size_t i = 0, j = 0; i <= *size; i++)
+	{
+		if (i == index) continue;
+		tempArrAddr[i] = arrAddr[j++];
+	}
+
+	tempArrAddr[index] = element;
+
+	(*size)++;
+	delete[] arrAddr;
+	return tempArrAddr;
+}
+
+
+int* deleteFront(int* arrAddr, int* size) {
+	int* tempArrAddr = new int[--(*size)];
+
+	for (size_t i = 0; i < *size; i++)
+		tempArrAddr[i] = arrAddr[i + 1];
+
+	delete[] arrAddr;
+	return tempArrAddr;
+}
+
+
+int* deleteBack(int* arrAddr, int* size) {
+	int* tempArrAddr = new int[--(*size)];
+
+	for (size_t i = 0; i < *size; i++)
+		tempArrAddr[i] = arrAddr[i];
+
+	delete[] arrAddr;
+	return tempArrAddr;
+}
+
+
+int* deleteByIndex(int* arrAddr, int* size, int index) {
+	int* tempArrAddr = new int[*size - 1];
+
+	for (size_t i = 0, j = 0; i < *size; i++) {
+		if (i == index) continue;
+
+		tempArrAddr[j++] = arrAddr[i];
+	}
+
+	(*size)--;
+	delete[] arrAddr;
+	return tempArrAddr;
+}
+
+
+
+int main()
+{
+	srand(time(nullptr));
+	cout << left;
+
+	int size = 10;
+	int* arrAddr = new int[size];
+
+	fillArray(arrAddr, size);
+	printArray(arrAddr, size);
+
+	//// append
+	// arrAddr = append(arrAddr, &size, 77);
+
+
+	//// pushFront
+	// arrAddr = pushFront(arrAddr, &size, 78);
+
+
+	//// insert
+	// int* resultPtr = insertByIndex(arrAddr, &size, 1, 78);
+	// if (resultPtr != nullptr) arrAddr = resultPtr;
+
+
+	//// deleteFront
+	// arrAddr = deleteFront(arrAddr, &size);
+
+
+	//// deleteBack
+	// arrAddr = deleteBack(arrAddr, &size);
+
+
+	//// deleteByIndex
+	arrAddr = deleteByIndex(arrAddr, &size, 2);
+
+
+	printArray(arrAddr, size);
+
+
+	delete[] arrAddr;
+	arrAddr = nullptr;
+
+	system("pause");
+}

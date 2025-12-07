@@ -1,0 +1,114 @@
+#include <iostream>
+
+using namespace std;
+
+
+struct Date
+{
+	int _day;
+	int _month;
+	int _year = 1969;
+
+
+	// Default constructor
+	Date()
+	{
+		_day = 1;
+		_month = 1;
+		_year = 1969;
+		cout << "Hakuna Matata" << endl;
+	}
+
+	// Parametli constructor
+	Date(int day, int month, int year)
+	{
+		_day = day;
+		_month = month;
+		_year = year;
+		cout << "Parametli constructor" << endl;
+
+	}
+
+	// Parametli constructor
+	Date(int day, int month)
+	{
+		_day = day;
+		_month = month;
+		cout << "Parametli ikinci constructor" << endl;
+
+	}
+};
+
+
+struct Student
+{
+	// field
+	char* _name;
+	char* _surname;
+	char* _email;
+	Date* _birthDate;
+
+	Student()
+	{
+		_name = nullptr;
+		_surname = nullptr;
+		_email = nullptr;
+		_birthDate = new Date();
+	}
+	
+	Student(const char* name,const char* surname, const char* email, Date* date)
+	{
+		_birthDate = date;
+		setEmail(email);
+		// ----------------------------------------
+		setName(name);
+		setSurName(surname);
+		
+	}
+
+	// mehtod
+	void setName(const char* name)
+	{
+		int len = strlen(name);
+		_name = new char[len + 1];
+		for (size_t i = 0; i < len; i++)
+			_name[i] = name[i];
+		_name[len] = '\0';
+	}
+
+	void setSurName(const char* surname)
+	{
+		int len = strlen(surname);
+		_surname = new char[len + 1];
+		for (size_t i = 0; i < len; i++)
+			_surname[i] = surname[i];
+		_surname[len] = '\0';
+	}
+	void setEmail(const char* email)
+	{
+		int len = strlen(email);
+		_email = new char[len + 1];
+		for (size_t i = 0; i < len; i++)
+			_email[i] = email[i];
+		_email[len] = '\0';
+	}
+
+	void print()
+	{
+		cout << _name << endl;
+		cout << _surname << endl;
+		cout << _email << endl;
+		cout << _birthDate->_day << "/" << _birthDate->_month <<"/" <<_birthDate->_year << endl;
+	}
+
+};
+
+
+
+int main()
+{
+	Student* newSt = new Student("Ramzan", "haciyev", "ramazan@gmail.com", new Date(3,8,2004));
+
+	newSt->print();
+}
+

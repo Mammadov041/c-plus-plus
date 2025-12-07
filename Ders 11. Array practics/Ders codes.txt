@@ -1,0 +1,258 @@
+#include<iostream>
+#include <list>
+#include<conio.h>
+using namespace std;
+
+
+// & => adress of operator 
+// * => dereference = > addressdeki deyere catir
+
+int main()
+{
+
+	/*
+	int arr[3]{ 15, 21, 38 };
+
+	cout << *(arr + 0) << " " << arr[0] << endl;
+	cout << *(arr + 1) << " " << arr[1] << endl;
+	cout << *(arr + 2) << " " << arr[1] << endl;
+	*/
+
+	///*
+	//10. -10 və 30 arasında random rəqəmlərdən ibarət ölçüsü 10 olan
+	//massiv yaradın. Birinci mənfi ədəddən sonra gələn bütün rəqəmləri
+	//toplayan program yazın. (1,2,-3,4,5,-6,7 bu halda , 4+5+(-6)+7
+	//olacaq)	
+	//*/
+	//int min = -10, max = 30;
+	//int arr[10]{};
+
+	//// fill array
+	//srand(time(NULL));
+	//for (size_t i = 0; i < 10; i++)
+	//	arr[i] = min + rand() % (max - min);
+	//
+	//// show array
+	//cout << endl;
+	//for (size_t i = 0; i < 10; i++)
+	//	cout << arr[i] << " ";
+	//cout << endl;
+
+	//// hesabat
+	//int cem = 0;
+	//int index=0;
+	//
+	//for (size_t i = 0; i < 10; i++)
+	//{
+	//	if (arr[i] < 0)
+	//	{
+	//		index = i;
+	//		break;
+	//	}
+	//}
+	//for (size_t j = index + 1; j < 10; j++)
+	//{
+	//	cem += arr[j];
+	//}
+	//cout << "Cem : " << cem << endl;
+
+
+//	/*
+//	
+//	8. 1 və 100 arasında random rəqəmlərdən ibarət ölçüsü 10 olan massiv
+//yaradın. 3-ə, 5-ə.7-ə bölünən rəqəmlərin sayını tapın. (ayrı-ayrı)
+//	*/
+//
+	//int min = 1, max = 100;
+	//int arr[10]{};
+	//int uc = 0, yeddi = 0, bes = 0;
+
+	//// fill array
+	//srand(time(NULL));
+	//for (size_t i = 0; i < 10; i++)
+	//	arr[i] = min + rand() % (max - min);
+
+	//// show array
+	//cout << endl;
+	//for (size_t i = 0; i < 10; i++)
+	//	cout << arr[i] << " ";
+	//cout << endl;
+//	
+//	// hesabat
+//	for (size_t i = 0; i < 10; i++)
+//	{
+//		if (arr[i] % 3 == 0)
+//			uc++;
+//		if (arr[i] % 7 == 0)
+//			yeddi++;
+//		if (arr[i] % 5 == 0)
+//			bes++;
+//	}
+//	cout << "Uc: " << uc << endl;
+//	cout << "bes: " << bes << endl;
+//		cout << "yeddi: " << yeddi << endl;
+
+
+	// ------------------------------------------------------
+	// ------------------------------------------------------
+	/*
+	15. 2 və 200 arasında random rəqəmlərdən ibarət ölçüsü 20 olan
+massiv yaradın. Massivdəki bütün sadə rəqəmləri ekrana çıxaran
+program yazın.
+	*/
+
+	//int min = 2, max = 200;
+	//int arr[20]{};
+
+	//// fill array
+	//srand(time(NULL));
+	//for (size_t i = 0; i < 20; i++)
+	//	arr[i] = min + rand() % (max - min);
+
+	//// show array
+	//cout << endl;
+	//for (size_t i = 0; i < 20; i++)
+	//	cout << arr[i] << " ";
+	//cout << endl;
+
+	//int sade = 0;
+	//for (size_t i = 0; i < 20; i++)
+	//{
+	//	sade = 0;
+	//	for (size_t j = 1; j <= arr[i]; j++)
+	//	{
+	//		if (arr[i] % j == 0)
+	//			sade += 1;
+	//	}
+	//	if (sade <= 2)
+	//	{
+	//		cout << arr[i] << " Sadedir" << endl;
+	//	}
+	//}
+
+
+/*
+
+
+18. Ölçüsü 5 olan iki massiv yaradın A və B . Ölçüsü 10 olan üçüncü
+massiv yaradın C. C massivinə A və B dən sıra ilə elemntləri
+kopyalayın . (məs: С[0]=A[0], С[1]=B[0], C[2]=A[1], C[3]=B[1] və
+s.)
+*/
+
+/*int arr_1[10]{ };
+int arr_2[5]{ 1,2,3,4,5 };
+int arr_3[5]{ 6,7,8,9,10 };
+
+int Index_2 = 0;
+int Index_3 = 0;
+for (size_t i = 0; i < 10; i++)
+{
+	if (i % 2 == 0)
+	{
+		arr_1[i] = arr_2[Index_2];
+		Index_2++;
+	}
+	else
+	{
+		arr_1[i] = arr_3[Index_3];
+		Index_3++;
+	}
+}
+
+for (size_t i = 0; i < 10; i++)
+{
+	cout << arr_1[i] << " ";
+}*/
+
+///*
+//
+//1)  M və N ölçülü iki ədəd massiv verilib. Üçüncü massivəbu iki
+//	massivdə ortaq olan rəqəmləri yazan program yazın. Üçüncü
+//	massivdə rəqəmlər təkrarlanmasın.
+//*/
+//	int arr_1[5]{ 1,2,1,2,3 };
+//	int arr_2[10]{ 1,2,3,2,1,4,1,5,5,4 };
+//
+//	int arr_3[5]{};
+//	bool isCheck = true;
+//	int index = 0;
+//	for (size_t i = 0; i < 5; i++)
+//	{
+//		isCheck = true;
+//		for (size_t j = 0; j < 10; j++)
+//		{
+//			if (arr_1[i] == arr_2[j])
+//			{
+//				break;
+//			}
+//		}
+//
+//		for (size_t k = 0; k < 5; k++)
+//		{
+//			if (arr_3[k] == arr_1[i])
+//			{
+//				isCheck = false;
+//			}
+//		}
+//
+//		if (isCheck == true)
+//		{
+//			arr_3[index] = arr_1[i];
+//			index++;
+//		}
+//	}
+//
+//
+//	for (size_t i = 0; i < index; i++)
+//	{
+//		cout << arr_3[i] << " ";
+//	}
+
+
+	///*
+
+	//5)  -20 və 20 aralığında rəqəmlərlə dolmuş, ölçüsü 10 olan massiv
+	//	yaradın. Bütün mənfi ədədləri onların modulu ilə əvəz edin.
+
+	//	*/
+
+	//int min = -20, max = 20;
+	//int arr[10]{};
+
+	//// fill array
+	//srand(time(NULL));
+	//for (size_t i = 0; i < 10; i++)
+	//	arr[i] = min + rand() % (max - min);
+
+	//// show array
+	//cout << endl;
+	//for (size_t i = 0; i < 10; i++)
+	//	cout << arr[i] << " ";
+	//cout << endl;
+
+	//// evez etme prosesi
+	//for (size_t i = 0; i < 10; i++)
+	//{
+	//	if (arr[i] < 0)
+	//	{
+	//		arr[i] = arr[i] * -1;
+	//	}
+	//}
+
+
+	//cout << endl;
+	//for (size_t i = 0; i < 10; i++)
+	//	cout << arr[i] << " ";
+	//cout << endl;
+
+
+	/*
+
+4)  -20 və 20 aralığında rəqəmlərlə dolmuş, ölçüsü 10 olan massiv
+	yaradın. Massivi elə düzün ki, ilk öncə müsbətlər daha sonra
+	mənfilər gəlsin. 0-ı müsbət kimi sayın.
+
+*/
+
+}

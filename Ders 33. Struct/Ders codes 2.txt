@@ -1,0 +1,98 @@
+#include <iostream>
+#include <cassert>
+#include <cmath>
+using namespace std;
+
+
+//// En Boyuye gore hesablanir
+//
+//struct Vusal
+//{
+//	int* b;
+//	char* d;
+//	int a;
+//	int q;
+//
+//};
+// -------------------------------------------------
+// OOP  => Ozunde 4 esas prinsipi birleshdire object yonumlu paradiqmadir
+// 
+// 1. Inheritence   (toreme) (public, private, protected)
+// 2. Encapsulation => fieldlerin ve bezi deyerlerin qorunmasi kapsullasdirilmasi
+//						set ve get  mothodlari komekliyi ile
+// 3. Polymorphism
+// 4. Abstraction
+
+//
+//// 1. Inheritence  (bir struct - in diger classdan toreyerek onun funksiyanalliqlarini dashimasi)
+//
+//struct Person
+//{
+//public:
+//	char* name;
+//private:
+//	char* surname;
+//protected:
+//	int age;
+//
+//};
+//
+//// Default olaraq Person classinin default constructoru ishe dushur
+//struct Student : private Person
+//{
+//	int* marks;
+//	int countMark = 0;
+//	
+//	void a()
+//	{
+//		this->age;
+//	}
+//};
+//
+
+
+struct Student
+{
+public:
+	char* name;
+
+	Student(char* name, char* surname, int age)
+	{
+		this->name = name;
+		setSurname(surname);
+		this->age = age;
+	}
+
+	char* getSurname()
+	{
+		return this->surname;
+	}
+	void setSurname(char * s)
+	{
+		int len = strlen(s);
+		if (len >= 3 && (int(s[0]) >= 65 && int(s[0]) <= 90))
+			this->surname = s;
+		else
+			assert(!"Program ciokdu");
+	}
+	
+private:
+	char* surname = new char[] {"Orxaaaaaaaaaaaaaaaaaaaaan"};
+	int age;
+
+};
+
+
+
+
+int main()
+{
+	//Student orxan;
+	//orxan.name = new char[] {};
+	//orxan.setSurname(new char[] {"Ljibrgfjber"});
+	//cout << orxan.getSurname() << endl;
+	
+	
+	Student orxan(new char[] {"1"}, new char[] {"2"}, 1);
+}
+

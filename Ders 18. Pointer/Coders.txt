@@ -1,0 +1,76 @@
+#include<iostream>
+#include<conio.h>
+#include<math.h>
+using namespace std;
+
+void printArray(int* arr, const int* s)
+{
+	for (size_t i = 0; i < *s; i++)
+	{
+		// cout << *(arr + i) << " ";
+		cout << arr[i] << " ";
+	}
+	cout << endl;
+}
+
+int sum(int* arr, const int* s)
+{
+	int cem = 0;
+	for (size_t i = 0; i < *s; i++)
+	{
+		cem += arr[i];
+	}
+	return cem;
+}
+
+template<typename T>
+void swap(T* num_1, T* num_2)
+{
+	*num_1 = *num_1 * *num_2;
+	*num_2 = *num_1 / *num_2;
+	*num_1 = *num_1 / *num_2;
+}
+void main()
+{
+
+	///*
+	//	5. Tam ədədlərdən ibarət massivin elementlərini toplayan program
+	//		yazın.
+	//*/
+	//const int size = 5;
+	//int arr[size]{ 1,2,3,4,5 };
+
+	//printArray(arr, &size);
+
+	//int a = sum(arr, &size);
+
+	//cout << a << endl;
+
+
+
+	//3. Pointerdən istifadə edərək, iki dəyişənin yerini dəyişən program
+	//	yazın.
+
+	double a = 10;
+	double b = 20;
+
+	//// way 1
+	//int temp = a;
+	//a = b;
+	//b = temp;
+
+
+	// way 2
+
+	//a = a * b; // 200
+	//b = a / b; // 10
+	//a = a / b; // 20
+	
+	swap(&a, &b);
+	
+
+
+	cout << "a: " << a << endl;
+	cout << "b: " << b << endl;
+	
+}

@@ -1,0 +1,156 @@
+#include<iostream>
+#include <list>
+#include<conio.h>
+using namespace std;
+
+
+
+
+int main() {
+	//	/*
+	//
+	//	5. Rəqəmi sola sürüşdürən program yazmalısınız. İstifadəçi iki ədəd
+	//daxil edir. (məs. 12345 və 3, çıxışda 45123 rəqəmi alınmalıdır)
+	//
+	//*/
+	//	int num, surusme, count = 0; // 3456
+	//	cout << "Ededi ve ustunu ardicil daxil edin: ";
+	//	cin >> num >> surusme;
+	//
+	//
+	//	int copYnum = num;
+	//	do
+	//	{
+	//		count++;
+	//		copYnum /= 10;
+	//	} while (copYnum > 0);
+	//
+	//	int onUstu = 1;
+	//	for (size_t i = 0; i < count - surusme; i++)
+	//		onUstu *= 10;
+	//
+	//
+	//	int onUstu_2 = 1;
+	//	for (size_t i = 0; i < surusme; i++)
+	//		onUstu_2 *= 10;
+	//
+	//	int numRight = num % onUstu; // 3456
+	//	int numLeft = num / onUstu; // 12
+	//
+	//	int total = (numRight * onUstu_2) + numLeft;
+	//
+	//	cout << "Netice: " << total << endl;
+
+
+
+
+		/*
+			6. 1-100 arasındakı bütün sadə ədədləri çıxaran program yazın. Burada,
+			dövr içərisində dövr işlətməlisiniz. Xarici dövr 1-100 arasında hərəkət
+			edəcək. Daxili dövr isə ədədin sadə olub olmadığını yoxlayacaq.
+		*/
+		/*int start = 1, end = 100;
+		int bolen = 1, bolenSay = 0;
+		do
+		{
+			bolen = 1;
+			bolenSay = 0;
+
+			do
+			{
+				if (start % bolen == 0)
+				{
+					bolenSay++;
+
+				}
+				bolen++;
+			} while (start >= bolen);
+
+
+			if (bolenSay == 2) cout << start << " => sade eddir" << endl;
+
+			start++;
+		} while (start <= end);*/
+
+		// //////////////////////////////////////////////////////
+		////patterin 14
+		//int a=0;
+		//for (size_t row = 5; row >= 1; row--)
+		//{
+		//	a = 0;
+		//	for (size_t column = 5; column >= 1; column--)
+		//	{
+		//		cout << row + a << " ";
+		//		a += 5;
+		//	}
+		//	cout << endl;
+		//}
+
+		////patterin 9
+
+		//for (size_t row = 1; row <= 5; row++)
+		//{
+		//	
+		//	for (size_t column = 1; column <= 5; column++)
+		//	{
+		//		cout << column * row << " ";
+		//	
+		//	}
+		//	cout << endl;
+		//}
+
+
+		////patterin 9
+		//int a = 1;
+		//for (size_t row = 1; row <= 10; row++)
+		//{
+		//	a = 1;
+		//	for (size_t column = 1; column <= 10; column++)
+		//	{
+		//		if (column % 2 == 0)
+		//		{
+		//			cout << a << " ";
+		//			a++;
+		//		}
+		//		else
+		//		{
+		//			cout << row << " ";
+		//		}
+
+		//	}
+		//	cout << endl;
+		//}
+
+	////patterin 14
+	//int a = 0;
+	//for (size_t row = 5; row >= 1; row--)
+	//{
+	//	a = 0;
+	//	for (size_t column = 5; column >= 1; column--)
+	//	{
+	//		cout << row +a << " ";
+	//		a += 5;
+
+	//	}
+	//	cout << endl;
+	//}
+
+
+
+	//patterin 18
+	int a = 0;
+	for (size_t row = 1; row <= 5; row++)
+	{
+		a = 0;
+		for (size_t column = 1; column <= 5; column++)
+		{
+			if ((column + row) % 2 == 0)
+				cout << 0 << " ";
+			else
+				cout << 1 << " ";
+
+		}
+		cout << endl;
+	}
+
+}

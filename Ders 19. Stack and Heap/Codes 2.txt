@@ -1,0 +1,74 @@
+#include <iostream>
+
+using namespace std;
+void fillArray(int* myArray, int size, int min = 0, int max = 10)
+{
+	for (size_t i = 0; i < size; i++)
+		myArray[i] = min + rand() % (max - min);
+}
+void printArray(int* myArray, int size)
+{
+	for (size_t i = 0; i < size; i++)
+		cout << myArray[i] << " ";
+	cout << endl;
+
+}
+
+
+int* add_to_end(int* oldArray, int *size, int newElement)
+{
+
+	int* newArray = new int[*size + 1];
+	for (size_t i = 0; i < *size; i++)
+	{
+		newArray[i] = oldArray[i];
+	}
+	newArray[*size] = newElement;
+
+	delete[] oldArray;
+	oldArray = nullptr;
+	(*size)++;
+
+	return newArray;
+
+}
+int* add_to_index(int* oldarr, int* size, int index, int element)
+{
+	int* newArr = new int[*size + 1];
+	for (size_t i = 0; i < index; i++)
+	{
+		newArr[i] = oldarr[i];
+	}
+
+	newArr[index] = element;
+	for (size_t i = index + 1; i < *size + 1; i++)
+	{
+		newArr[i] = oldarr[i - 1];
+	}
+
+	delete[] oldarr;
+	(*size)++;
+	return newArr;
+
+}
+
+
+
+int main()
+{
+
+
+
+	int size = 7;
+	int* arr = new int[size] {1, 2, 3, 4, 5,6,8};
+
+
+	//6. Dinmaik massivin göstərilən indexinə element əlavə edən funksiya
+	//yazın.
+
+	
+	arr = add_to_index(arr, &size, 2, 19);
+
+	printArray(arr, size);
+
+}

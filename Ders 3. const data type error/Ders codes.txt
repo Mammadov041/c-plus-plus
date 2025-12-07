@@ -1,0 +1,146 @@
+#include<iostream>
+
+
+using namespace std;
+
+typedef int i;
+typedef unsigned long long int lint;
+typedef unsigned short int ushort;
+
+int main()
+{
+	/*
+	const
+	sufix
+	data type
+	errors
+	*/
+
+	//// const => deyeri deyishe bilmeyen sabit deihsen yaratmaq ucundur
+	//// 1. compire time const => 
+	//// 2. run time const => 
+
+	////const int a = 10; //compire time const
+
+
+	//// run time const
+	//int a;
+	//cin >> a;
+	//const int b = a;
+
+	//--------------------------------------------------
+	//// sufix => f => l => ll => ull
+
+
+	// cout << 5.0f << endl;
+	// cout << 5ull << endl;
+	// ----------------------------------------	
+	// ----------------------------------------
+
+	// Data type 
+	// 1. Built-in data type (int, float double, char, int*, double*, char*)  => dil uzerinde hazir gelen data typelar
+	// 2. user define data type (calss, struct, typedef, enum, union) => Programist terefinden yaradilan data types
+
+	// // typedef =>  hazir data type-a ozumuzden nikname veriririk
+	// 
+	// lint a = 10;
+	// size_t q = 10;
+	// 
+	// int c = 10;
+	// i d = 10;
+	// ushort e = 10;
+
+	// -----------------------------------------------------------------------------------------
+	// -----------------------------------------------------------------------------------------
+
+	// Error => 
+		// 1. syntaxsis error => kod umumiyyeten run edilmir ise salinmir
+		// 2. compirer error  => 
+		// 3. run time        =>
+		// 4. link error      => 
+
+	// ------------------------------------------------------------------------------
+
+	//// TASK 1
+	//// Istifadeci 5 reqemli eded daxil edir ededin poliindrom olub olmamasini yoxlayin
+	//	
+	//int number;
+	//cout << "Eded daxil edin: ";
+	//cin >> number; // 1234
+
+	//int num_1 = number % 10;
+	//int num_2 = (number / 10) % 10;
+	//int num_3 = (number / 100) % 10;
+	//int num_4 = (number / 1000) % 10;
+	//int num_5 = (number / 10000) % 10;
+	//
+	//bool isCheck = (num_1 == num_5 && num_2 == num_4);
+	//cout << ((isCheck) ? "Poliindrom" : "Deyil") << endl;
+
+
+
+	/*
+	5. Mystatda, hər
+	12 bal ---- 5 qızıl
+	11 bal ---- 4 qızıl
+	10 bal ---- 3 qızıl
+	9 bal ---- 2 qızıl
+	8 bal ---- 1 qızıl
+	ilə qiymətləndirilir. İstifadəçi 12 balların sayını, 11 balların sayını , 10,9,8
+	balların sayını daxil edir. İstifadəçiyə neçə qızılı olduğunu hesablayan
+	program yazın.
+
+	*/
+
+	//int count_12, count_11, count_10, count_9, count_8;
+
+	//cout << "Enter count 12: ";
+	//cin >> count_12;
+
+	//cout << "Enter count11: ";
+	//cin >> count_11;
+
+	//cout << "Enter count 10: ";
+	//cin >> count_10;
+
+	//cout << "Enter count 9: ";
+	//cin >> count_9;
+
+	//cout << "Enter count 8: ";
+	//cin >> count_8;
+
+	//int total = (count_12 * 5) + (count_11 * 4) + (count_10 * 3) + (count_9 * 2) + count_8;
+	//cout << "Sizin xaliniz: " << total << endl;
+
+
+	/*
+	1. İstifadəçi gediləcək yolu, və maşının 100 kilometr üçün neçə litr
+	benzin işlətdiyini daxil edir. Gediləcək yol üçün lazım olan benzin
+
+	miqdarını və onun qiymətini hesablayan proqram yazın. (benzin 1 litr-
+	0.90 azn)
+
+	*/
+
+	//float gedilecekYol, serfiyyat100;
+	//cout << "Gedilecek yolu daxil edin: ";
+	//cin >> gedilecekYol; // 650
+
+	//cout << "Masininizin serfiyyatini daxil edin 100km: ";
+	//cin >> serfiyyat100;
+
+	//float beninfor_1_km = serfiyyat100 / 100;
+
+	//float totalBenzinLitir = beninfor_1_km * gedilecekYol;
+
+	//float totalAZN = totalBenzinLitir * 0.9;
+
+	//cout << totalAZN << endl;
+
+
+
+}
+
+
+
+

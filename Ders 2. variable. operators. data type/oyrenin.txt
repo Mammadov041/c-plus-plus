@@ -1,0 +1,5 @@
+Assigment
+Data types
+type modifiers
+ternaly
+Error (nece cur olur ve s)
